@@ -1,58 +1,44 @@
 const photo = (id) => `/assets/img/photos/${id}.jpg`;
 
 /* ---------- Portfolio ---------- */
-const site = (url, img, headline, tags, name, cat) => ({ url, img, headline, tags, name, cat });
-const work = (img, name, desc, metric) => ({ img, name, desc, metric });
+const site = (url, img, headline, tags, name, cat, frame = true) => ({ url, img, headline, tags, name, cat, frame });
+
+const liveSites = {
+  aravinth: site('https://draravinthdentalcare.com/', 'draravinthdentalcare', 'Gentle Root Canal, Implants & Braces in Namakkal', [['Location', 'Namakkal, TN'], ['Rating', '4.9★ (291+ Reviews)']], "Dr. Aravinth's Dental Care", 'Healthcare & Dentistry', true),
+  stm: site('https://stmconstructions.com/', 'stmconstructions', 'Builders, Structural Consultancy & Construction in Erode', [['Location', 'Erode, TN'], ['Sector', 'Construction & Builders']], 'STM Constructions', 'Construction & Real Estate', false),
+  solar: site('https://runhitechsolar.com/', 'runhitechsolar', 'MNRE-Approved Solar EPC & Net-Metering in Namakkal', [['Installations', '550+ Rooftops'], ['Warranty', '30-Year Tier-1']], 'Run Hi Tech Solar', 'Clean Energy & Solar EPC', false),
+  jobs: site('https://nammaoorujobs.com/jobs', 'nammaoorujobs', 'Local Job Portal & Verified HR Recruitment for Tamil Nadu', [['Region', 'Tamil Nadu'], ['Type', 'Dynamic Job Portal']], 'Namma Ooru Jobs', 'Recruitment & Job Portal', true),
+  vanexa: site('https://vanexatechhub.com/', 'vanexatechhub', 'Custom Enterprise Environments, Web & iOS Applications', [['Focus', 'Enterprise & Cloud'], ['Status', 'MSME Registered']], 'Vanexa Tech Hub', 'Enterprise Technology', true),
+  tence: site('https://tence.in/', 'tence', 'React/Next.js Web, Native iOS/Android & Growth Engineering', [['Stack', 'React / Next.js'], ['Scope', 'Web, Apps & Growth']], 'TENCE', 'Software & Growth Agency', true),
+  buddy: site('https://buddy-mattress-f3m.pages.dev/', 'buddy-mattress', 'Orthopedic Mattresses, Pillows & Sleep Comfort Store', [['Store', 'D2C E-commerce'], ['Products', 'Sleep & Comfort']], 'Buddy Mattress', 'E-commerce & D2C', true),
+  anura: site('https://anurabyanjana.com/', 'anurabyanjana', 'Fine Jewelry, Bridal Sets & Heritage Collections in Kerala', [['Craft', 'BIS Hallmark'], ['Store', 'E-commerce']], 'Anura by Anjana', 'E-commerce & Jewelry', true),
+};
 
 const portfolio = [
   { label: 'Website Design', icon: 'i-globe', type: 'site', tabs: {
-    'Static Website': [
-      site('https://aravinth-dental-care.pages.dev', 'dental', 'Comprehensive Dental Care, Implants & Root Canal in Namakkal', [['Location', 'Namakkal, TN'], ['Specialty', 'Multi-Specialty']], 'Dr. Aravinth Dental Care', 'Dentistry & Oral Healthcare'),
-      site('https://www.vmmeditech.in', 'dental', 'ICU & Hospital Critical Equipment Catalog', [['Page Speed', '0.6s'], ['Catalog', '250+ Devices']], 'Vmmeditech Healthcare', 'Medical Equipment'),
-      site('https://www.anithapackers.com', 'warehouse', 'Household & Corporate Relocation Specialist', [['TN Google Rank', '#1'], ['Lead Growth', '+180%']], 'Anitha Packers & Movers', 'Logistics & Moving'),
-    ],
-    'Dynamic Website': [
-      site('https://www.tamilstarevents.com', '1551288049-bebda4e38f71', 'Concert Ticketing & Dynamic News CMS Portal', [['Tickets Sold', '45,000+'], ['Dynamic CMS', 'Real-time']], 'TamilStar Media & Events', 'Entertainment & Media'),
-      site('https://www.eroderealestate.in', '1560518883-ce09059eeffa', 'MLS Property Search & Real-Time Filter Portal', [['Active Listings', '2,500+'], ['Inquiries', '850/mo']], 'Erode Real Estate Hub', 'Real Estate MLS'),
-      site('https://www.careclinicportal.com', '1519494026892-80bbd2d6fd0d', 'Doctor Slot Availability & Scheduling Portal', [['Specialists', '40+ Doctors'], ['Bookings', '12,000+']], 'CareClinic Appointments', 'Healthcare Appointments'),
-    ],
-    'Enterprise Solutions': [
-      site('https://erp.texmillenterprises.com', '1581092160607-ee22621dd758', 'Loom Telemetry, Yarn Inventory & GST Billing', [['Looms Monitored', '120 Units'], ['Uptime', '99.98%']], 'TexERP Mill Management', 'Textile Manufacturing'),
-      site('https://dispatch.omnilogistics.in', '1504868584819-f8e8b4b6d7e3', 'Real-Time Fleet Telemetry & Dispatch ERP', [['Active Trucks', '480 Vehicles'], ['On-Time Rate', '99.2%']], 'OmniLogistics Fleet OS', 'Supply Chain & Freight'),
-      site('https://core.carehospitalgroup.in', '1504868584819-f8e8b4b6d7e3', 'Hospital Information System & Clinical Cloud', [['Beds Managed', '350 Beds'], ['Patient Records', '150K+']], 'HospitalCore Clinical ERP', 'Hospital Chain HIS'),
-    ],
-    'E-commerce Website': [
-      site('https://buddy-mattress.pages.dev', '1472851294608-062f824d29cc', 'Orthopedic Mattresses, Pillows & Sleep Comfort', [['Trial Period', '100 Nights'], ['Warranty', '10 Years']], 'Buddy Mattress', 'Mattresses & Sleep Comfort'),
-    ],
-  } },
-  { label: 'Digital Marketing', icon: 'i-mega', type: 'work', tabs: {
-    'Google Ads': [work('1556742049-0cfed4f6a45d', 'Erode Bakery & Cafe', 'Hyper-Local Search & Google Map Ads', '₹8.40 Cost Per Lead')],
-    'Facebook Ads': [work('1611162617213-7d7a39e9b1d7', 'Textile Hub Tamil Nadu', 'Pan-India B2B Wholesaler Generation', '6.2x ROAS Return')],
-    'Instagram Ads': [work('1534438327276-14e5300c3a48', 'Pepy Fishing Gears', 'Viral Video Ads & D2C Conversions', '3.2M Impressions')],
-    'SEO & GEO': [work('1551288049-bebda4e38f71', 'Clinic Care Erode', 'Google Map 3-Pack & AI Search Ranking', 'Rank #1 for 18 Keywords')],
-    'Google Map': [work('1504711434969-e33886168f5c', 'Kongu Organic Farms', 'Local GMB Verification & Review Boost', '4.9★ (380 Reviews)')],
-    'Content Writing': [work('1432888498266-38ffec3eaf0a', 'Ticvic Technologies', 'B2B Enterprise Technical Whitepapers', '+240% Organic Inbound')],
-  } },
-  { label: 'Graphic Design', icon: 'i-palette', type: 'work', tabs: {
-    'Package Design': [
-      work('1589985270826-4b7bb135bc9d', 'Farms Craft Organic', 'Biodegradable Food Pouch & Labeling', 'Export Packaging Grade'),
-      work('1564890369478-c89ca6d9cde9', 'Nilgiris Green Leaf Tea', 'Luxury Matte Tin Canister Typography', 'Award Winning Design'),
-    ],
-    'Logo Design': [work('1600132806370-bf17e65e942f', 'Sree Textiles & Silks', 'Minimalist Peacock Loom Brand Mark', 'Full Vector Identity')],
-    'Ads Poster': [work('1542744094-24638eff58bb', 'Erode Shopping Fest', 'High-Contrast Billboard & Social Creatives', 'Multi-Format Assets')],
-    'Catalogue': [work('1561070791-2526d30994b5', 'Nilgiris Natural Honey', '24-Page Premium B2B Export Brochure', 'Print Ready CMYK')],
-    'Website Banner': [work('1558618666-fcd25c85cd64', 'Two Leaf One Bud Tea', 'Retina Web Headers & Promotional Strips', 'Web & Mobile Ready')],
+    'All Projects': [liveSites.aravinth, liveSites.jobs, liveSites.stm, liveSites.solar, liveSites.vanexa, liveSites.tence, liveSites.buddy, liveSites.anura],
+    'Business Websites': [liveSites.aravinth, liveSites.stm, liveSites.solar],
+    'Dynamic & Tech': [liveSites.jobs, liveSites.vanexa, liveSites.tence],
+    'E-commerce': [liveSites.buddy, liveSites.anura],
   } },
 ];
 
 const siteCard = (s) => `
   <article class="work-card">
-    <div class="browser-bar"><span class="url"><svg><use href="#i-lock"/></svg>${esc(s.url)}</span><span class="bar-icons"><svg><use href="#i-laptop"/></svg><a href="${s.url}/" target="_blank" rel="noopener" aria-label="Visit ${esc(s.name)}"><svg><use href="#i-ext"/></svg></a></span></div>
-    <a class="work-shot" href="${s.url}/" target="_blank" rel="noopener">
-      <img src="${photo(s.img)}" alt="${esc(s.name)}" loading="lazy">
-      <span class="shot-overlay"><strong>${esc(s.headline)}</strong><span class="tags">${s.tags.map(([k, v]) => `<span>${esc(k)}: <b>${esc(v)}</b></span>`).join('')}</span></span>
+    <div class="browser-bar">
+      <span class="url"><svg><use href="#i-lock"/></svg>${esc(s.url.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</span>
+      <span class="bar-icons"><a href="${s.url}" target="_blank" rel="noopener" aria-label="Visit ${esc(s.name)}"><svg><use href="#i-ext"/></svg></a></span>
+    </div>
+    <a class="work-shot" href="${s.url}" target="_blank" rel="noopener">
+      <img src="/assets/img/portfolio/${s.img}.jpg" alt="${esc(s.name)}" loading="lazy">
+      ${s.frame ? `<iframe class="work-frame" src="${s.url}" title="${esc(s.name)}" loading="lazy" tabindex="-1"></iframe>` : ''}
     </a>
-    <div class="work-body"><h3>${esc(s.name)}</h3><p>${esc(s.cat)}</p><button type="button" class="btn-soft" data-consult>Build Similar Site</button></div>
+    <div class="work-body">
+      <h3>${esc(s.name)}</h3>
+      <span class="work-cat-text">${esc(s.cat)}</span>
+      <p>${esc(s.headline)}</p>
+      <button type="button" class="btn-soft" data-consult>Build Similar Site</button>
+    </div>
   </article>`;
 
 const workCard = (w) => `
@@ -68,15 +54,30 @@ const workSub = $('#workSub');
 const workGrid = $('#workGrid');
 let mainIdx = 0;
 
+const scaleFrames = () => {
+  workGrid?.querySelectorAll('.work-shot').forEach((shot) => {
+    const f = shot.querySelector('.work-frame');
+    if (f && shot.clientWidth > 0) f.style.transform = `scale(${shot.clientWidth / 1280})`;
+  });
+};
+
 const renderWork = (subName) => {
   const group = portfolio[mainIdx];
   const subs = Object.keys(group.tabs);
   const active = subName || subs[0];
   workSub.innerHTML = subs.map((s) => `<button class="${s === active ? 'active' : ''}">${esc(s)}</button>`).join('');
   workGrid.innerHTML = group.tabs[active].map(group.type === 'site' ? siteCard : workCard).join('');
+  scaleFrames();
 };
-// Pages built from the home layout (e.g. the Namakkal home) may leave sections out.
-if (workMain) workMain.innerHTML = portfolio.map((g, i) => `<button class="${i === 0 ? 'active' : ''}" data-i="${i}"><svg><use href="#${g.icon}"/></svg>${esc(g.label)}</button>`).join('');
+if (workGrid && typeof ResizeObserver !== 'undefined') new ResizeObserver(scaleFrames).observe(workGrid);
+// Hide main category switcher when only one category has live projects.
+if (workMain) {
+  if (portfolio.length > 1) {
+    workMain.innerHTML = portfolio.map((g, i) => `<button class="${i === 0 ? 'active' : ''}" data-i="${i}"><svg><use href="#${g.icon}"/></svg>${esc(g.label)}</button>`).join('');
+  } else {
+    workMain.style.display = 'none';
+  }
+}
 workMain?.addEventListener('click', (e) => {
   const btn = e.target.closest('button');
   if (!btn) return;
