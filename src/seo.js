@@ -70,6 +70,21 @@ const PAGES = {
   '/locations/salem/': { title: 'Digital Marketing Agency in Salem | Real Result' },
   '/locations/coimbatore/': { title: 'Digital Marketing & Software Company in Coimbatore | Real Result' },
   '/locations/tamil-nadu/': { title: 'Digital Marketing Agency in Tamil Nadu | Real Result' },
+
+  // Marketing topic pages: local titles (descriptions come from each page's intro).
+  '/digital-marketing/seo/': { title: 'SEO Services in Namakkal & Karur | Real Result' },
+  '/digital-marketing/local-seo/': { title: 'Google Maps Ranking in Namakkal & Karur | Real Result' },
+  '/digital-marketing/google-ads/': { title: 'Google Ads Management in Namakkal & Karur | Real Result' },
+  '/digital-marketing/social-media-marketing/': { title: 'Social Media Marketing in Namakkal & Karur | Real Result' },
+  '/digital-marketing/content-marketing/': { title: 'Content Writing Services in Namakkal | Real Result' },
+  '/digital-marketing/geo/': { title: 'Get Your Business Into ChatGPT & AI Search | Real Result' },
+  '/digital-marketing/aio/': { title: "Show Up in Google's AI Answers | Real Result" },
+  '/digital-marketing/conversion-rate-optimization/': { title: 'Get More Enquiries From Your Website | Real Result' },
+
+  // Service pages that target "app development" and "website design" near our area.
+  '/services/mobile-app-development/': { title: 'Mobile App Development in Namakkal & Karur | Real Result' },
+  '/services/website-design/': { title: 'Website Design in Namakkal & Karur | Real Result' },
+  '/services/ecommerce-platforms/': { title: 'Ecommerce Website Development in Tamil Nadu | Real Result' },
 };
 
 // Routes left out of the sitemap (redirects or pages that canonicalise elsewhere).

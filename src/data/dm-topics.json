@@ -1,138 +1,149 @@
 {
   "seo": {
-    "crumb": "Search Engine Optimization (SEO)",
-    "eyebrow": "Organic Search Dominance · Tamil Nadu",
-    "h1": "SEO Agency in", "h1Accent": "Tamil Nadu",
-    "lead": "High-intent organic search rankings engineered through technical precision, programmatic content architecture, and white-hat domain authority. Built to capture buyers at the exact moment of commercial intent.",
-    "q": "What sets Real Result Marketing's SEO services apart in Tamil Nadu?",
-    "a": "Real Result Marketing is an engineering-first SEO company and digital marketing agency based in Tamil Nadu, serving businesses across Salem, Erode, Namakkal, Paramathi Velur, and Coimbatore. We solve critical technical bottlenecks—Core Web Vitals, JavaScript hydration, crawl budget optimization, and programmatic topic clustering—combined with authoritative digital PR, delivering predictable top-tier Google rankings without deceptive or spam tactics.",
-    "points": ["Exclusively 100% white-hat, sustainable search methodologies", "Advanced Core Web Vitals and crawlability engineering", "Intent-driven keyword clustering mapped directly to commercial revenue", "Transparent monthly reporting via Google Search Console and analytics"],
-    "cta": "Request Free SEO Audit",
-    "link": ["View SEO Case Studies", "/portfolio/"],
+    "crumb": "SEO (Google Ranking)",
+    "eyebrow": "Google Search Ranking · Namakkal, Paramathi Velur & Karur",
+    "h1": "SEO Services in",
+    "h1Accent": "Namakkal & Karur",
+    "lead": "SEO means improving your website so it shows up higher on Google when people search for what you sell. It takes a few months to build, but those visitors come without paying for every click.",
+    "q": "How does SEO help a local business?",
+    "a": "When someone in Namakkal, Paramathi Velur or Karur searches for a product or service, they usually call one of the first few businesses they see. SEO helps your website be one of them. We fix technical problems, write helpful pages for each of your services, and get your business mentioned on trusted websites, all within Google's rules.",
+    "points": ["Only safe methods that follow Google's rules", "Faster pages that open quickly on mobile phones", "Pages for the exact words your customers search", "A simple monthly report of your rankings and visitors"],
+    "cta": "Get a Free SEO Check",
+    "link": ["See Our Work", "/portfolio/"],
     "grid": {
-      "title": "Our Systematic SEO Framework",
-      "text": "We do not guess. Every optimization is executed against rigorous search engine quality evaluator guidelines.",
-      "items": [
-        ["code", "Deep Technical Audit", "Resolution of crawl bottlenecks, internal redirect chains, index bloat, schema markup flaws, and sub-second Core Web Vitals optimization."],
-        ["cpu", "Topical Authority & Mapping", "Complete keyword clustering that models buyer journey intent—answering transactional, commercial, and informational queries ahead of competitors."],
-        ["globe", "On-Page & Microdata", "Crafting semantic HTML5 structures, targeted H1-H3 hierarchies, direct-answer summary snippets, and verified Schema.org JSON-LD microdata."],
-        ["shield", "Digital PR & Authority", "Earning editorial backlinks, brand citations, and industry mentions from authentic publications across Tamil Nadu and global industry media."]
-      ]
+      "title": "How We Do SEO",
+      "text": "Four steps we follow for every website, explained simply.",
+      "items": [["code", "Fix Technical Problems", "We find and fix whatever stops Google from reading your website properly: slow pages, broken links and missing information."], ["search", "Find the Right Words", "We find out exactly what your customers type into Google, and plan a page for each important service or product."], ["doc", "Write Helpful Pages", "Clear pages that answer customers' questions, with the right headings and information Google looks for."], ["star", "Build Trust Online", "Mentions and links from directories, local news and industry websites that tell Google your business is trustworthy."]]
     },
     "related": {
-      "title": "Related Capabilities in Digital Marketing",
-      "text": "Explore connected search and paid acquisition channels.",
-      "links": [["Local SEO & Maps →", "/digital-marketing/local-seo/"], ["Generative Engine Optimization (GEO) →", "/digital-marketing/geo/"], ["Google Ads PPC →", "/digital-marketing/google-ads/"]]
+      "title": "Related Services",
+      "text": "SEO works best together with these.",
+      "links": [["Google Maps Ranking →", "/digital-marketing/local-seo/"], ["Show Up in ChatGPT & AI Search →", "/digital-marketing/geo/"], ["Google Ads →", "/digital-marketing/google-ads/"]]
     },
     "band": {
-      "title": "Stop Losing Search Traffic to Competitors",
-      "text": "Connect with our SEO engineering team in Erode. We will review your current domain, uncover keyword gaps, and build your organic ranking roadmap.",
-      "cta": "Book Search Strategy Session"
+      "title": "Want to Show Up on Google?",
+      "text": "Talk to our team in Paramathi Velur. We'll check your website for free, show you where you stand on Google and explain what will help most.",
+      "cta": "Book a Free SEO Check"
     }
   },
   "geo": {
-    "crumb": "Generative Engine Optimization (GEO)",
-    "eyebrow": "The Next Frontier of Search · AI Model Visibility",
-    "h1": "Generative Engine Optimization", "h1Accent": "(GEO)",
-    "lead": "When prospective clients ask ChatGPT, Perplexity, or Gemini to recommend the top provider in your industry, will your brand be cited? We structure your entity signals, factual datasets, and digital authority to secure AI engine recommendations.",
-    "q": "What is Generative Engine Optimization (GEO)?",
-    "a": "Generative Engine Optimization (GEO) is the practice of optimizing digital content and entity signals to be accurately discovered, cited, and recommended by Large Language Models (LLMs) and generative search engines—including ChatGPT Search, Perplexity AI, Google AI Mode, and Claude. GEO relies on concise definitions, authoritative third-party entity corroboration, structured tables, first-party proof, and comprehensive FAQ microdata.",
-    "points": ["Guaranteed indexability for AI crawlers including OAI-SearchBot and PerplexityBot", "Entity resolution: ensuring AI models clearly know your exact services and locations", "Direct answer formatting tailored for LLM Retrieval-Augmented Generation (RAG)", "Digital PR designed to generate authentic cross-web AI citations"],
-    "cta": "Schedule GEO Assessment",
-    "link": ["Explore AI Search & AIO Guide", "/digital-marketing/aio/"],
+    "crumb": "ChatGPT & AI Search",
+    "eyebrow": "Get Recommended by AI Assistants",
+    "h1": "Show Up in",
+    "h1Accent": "ChatGPT & AI Search",
+    "lead": "More people now ask ChatGPT, Gemini or Perplexity questions like \"which is a good dentist in Namakkal?\". We help make sure these AI tools know about your business and can recommend it.",
+    "q": "How do AI tools like ChatGPT decide which businesses to mention?",
+    "a": "AI assistants look for businesses that are described clearly and consistently across the internet: your website, Google listing, directories and reviews. If your details are missing, unclear or different in different places, the AI is less likely to mention you. We make your business information clear, correct and easy for these tools to read.",
+    "points": ["Your website set up so AI tools can read it", "The same clear business details everywhere online", "Short, direct answers to the questions customers ask", "Genuine mentions of your business on trusted websites"],
+    "cta": "Check My AI Visibility",
+    "link": ["How Google AI Answers Work", "/digital-marketing/aio/"],
     "grid": {
-      "title": "How We Make Brands Discoverable to AI",
-      "text": "LLMs do not rank keywords; they evaluate factual consensus, source reliability, and semantic clarity.",
-      "items": [
-        ["globe", "Entity Authority & Knowledge Graph", "We align your business identity across corporate registries, industry directories, and Knowledge Graph nodes to establish unequivocal entity clarity for LLM training and retrieval."],
-        ["chat", "RAG-Friendly Direct Answers", "Structuring core web pages with immediate 40–80 word direct answer summaries, technical comparison tables, and bulleted workflows that AI retrieval parsers extract effortlessly."],
-        ["shield", "Citable Evidence & Case Studies", "Publishing verifiable case studies with quantified metrics, named methodologies, and authentic client outcomes that AI models cite as factual proof in user conversations."]
-      ]
+      "title": "How We Help AI Tools Find You",
+      "text": "AI assistants recommend businesses they can clearly understand and trust.",
+      "items": [["shield", "Consistent Business Details", "Your name, address, phone, services and towns you serve are the same on your website, Google and every directory."], ["doc", "Clear, Direct Answers", "Pages that answer common questions in a few clear sentences, which AI tools can easily pick up and quote."], ["star", "Real Proof", "Genuine reviews, real project examples and honest facts about your business that AI tools can trust."]]
     }
   },
   "google-ads": {
-    "crumb": "Google Ads & PPC",
-    "eyebrow": "High-Intent Commercial Paid Acquisition",
-    "h1": "Google Ads & PPC Management in", "h1Accent": "Tamil Nadu",
-    "lead": "Capture ready-to-buy customers with precision Google Search, Shopping, and Remarketing campaigns. We eliminate wasted ad spend through negative keyword sculpting, conversion tracking, and high-converting dedicated landing pages.",
-    "q": "Why choose Real Result Marketing for Google Ads in Tamil Nadu?",
-    "a": "Many businesses waste 40–60% of their Google Ads budget on broad-match queries and unqualified clicks. Real Result Marketing builds granular single-theme ad groups, enforces strict negative keyword lists, implements offline conversion tracking, and designs bespoke landing pages that consistently achieve above-average Quality Scores, resulting in lower cost-per-click and higher profit margins.",
-    "points": ["Laser-targeted B2B and consumer Google Search campaigns", "Advanced Dynamic Number Insertion (DNI) call tracking", "Bespoke conversion-optimized landing pages included", "Transparent ad spend management with direct client billing access"],
-    "cta": "Request PPC Audit",
-    "link": ["View ROAS Results", "/portfolio/"]
+    "crumb": "Google Ads",
+    "eyebrow": "Google Search, Shopping & Maps Ads",
+    "h1": "Google Ads Management in",
+    "h1Accent": "Namakkal & Karur",
+    "lead": "Google Ads put your business at the top of Google the day they start. You pay only when someone clicks, and we make sure your money is spent on people who are likely to call or buy.",
+    "q": "Why do some Google Ads waste money?",
+    "a": "Ads often show for searches that have nothing to do with your business, or send people to a page that doesn't make it easy to contact you. We choose your searches carefully, block the wasteful ones, set up call and enquiry tracking, and send visitors to clear pages with call and WhatsApp buttons. Every week you see what your money brought in.",
+    "points": ["Ads for the searches your customers actually type", "Call and WhatsApp tracking, so you know which ads work", "Simple pages that turn clicks into enquiries", "Your ad money is paid directly to Google from your own account"],
+    "cta": "Get a Free Google Ads Check",
+    "link": ["See Our Work", "/portfolio/"],
+    "grid": {
+      "title": "How We Run Your Google Ads",
+      "text": "Simple steps to make every rupee count.",
+      "items": [["search", "Choose the Right Searches", "We find the searches that bring buying customers and avoid the ones that only waste clicks."], ["doc", "Write Clear Ads", "Short, clear ads that say what you offer and where, with your phone number and location."], ["target", "Track Every Enquiry", "Calls, WhatsApp messages and forms are tracked, so you see which ads bring business."], ["chat", "Improve Every Week", "We check results weekly, stop what doesn't work and put more into what does."]]
+    }
   },
   "social-media-marketing": {
-    "crumb": "Social Media Marketing",
-    "eyebrow": "Full-Funnel Paid Social & Brand Authority",
-    "h1": "Social Media Marketing in", "h1Accent": "Tamil Nadu",
-    "lead": "Transform social engagement into qualified revenue. We combine creative storytelling, Tamil Nadu regional cultural nuances, and data-driven Meta and LinkedIn audience targeting to build brand loyalty and predictable commercial lead pipelines.",
-    "q": "What is Real Result's Social Media Strategy for Tamil Nadu businesses?",
-    "a": "We develop creative assets tailored to Tamil Nadu's diverse consumer and business landscapes. From LinkedIn thought leadership campaigns for Coimbatore, Salem, and Erode manufacturing and industrial firms to high-velocity Instagram and Facebook direct-response funnels for retail, poultry, and consumer brands in Namakkal and Paramathi Velur, our performance social strategy turns impressions into measurable customer inquiries.",
-    "points": ["B2B LinkedIn lead generation targeting executive decision-makers", "High-converting Meta (Instagram & Facebook) catalog and lead ad funnels", "Authentic Tamil Nadu regional creative direction and video production", "Multi-touch attribution tracking to measure true customer acquisition cost (CAC)"],
-    "cta": "Plan Social Campaign"
+    "crumb": "Instagram & Facebook Marketing",
+    "eyebrow": "Instagram, Facebook, YouTube & LinkedIn",
+    "h1": "Social Media Marketing in",
+    "h1Accent": "Namakkal & Karur",
+    "lead": "We make Reels, posts and ads that local people actually stop to watch, and we show them to people in your area who are likely to buy, with a one-tap WhatsApp button to reach you.",
+    "q": "What does social media marketing do for my business?",
+    "a": "Regular, good-looking posts and Reels keep your business in people's minds and build trust before they buy. Paid ads on Instagram and Facebook let you reach new customers in your town, and LinkedIn helps you reach business buyers. We plan the content, create it in Tamil and English, run the ads and report the enquiries they bring.",
+    "points": ["Reels, posts and stories made for your brand", "Instagram and Facebook ads shown to people near you", "LinkedIn ads for businesses that sell to other businesses", "Content in Tamil and English that feels local"],
+    "cta": "Plan My Social Media",
+    "grid": {
+      "title": "How We Handle Your Social Media",
+      "text": "From the first idea to the weekly report.",
+      "items": [["doc", "Plan the Content", "A monthly plan of posts, Reels and offers that fits your business and festivals."], ["share", "Create Reels & Posts", "Photos, videos and designs that look professional and feel local."], ["target", "Run Targeted Ads", "Ads shown to people by area, age and interests, with a WhatsApp button to contact you."], ["chat", "Report the Results", "A simple report of how many people saw your posts and how many enquiries came in."]]
+    }
   },
   "aio": {
-    "crumb": "AI Search Optimization (AIO)",
-    "eyebrow": "Google AI Overviews & Algorithmic Synthesis",
-    "h1": "AI Search Optimization", "h1Accent": "(AIO)",
-    "lead": "Google search results are increasingly dominated by AI Overviews and synthesized answers. We optimize your website's content layout, schema microdata, and answer structures to secure prominent inclusion in Google's generative answer panels.",
-    "q": "What is the difference between AIO and Traditional Search?",
-    "a": "AI Search Optimization (AIO) focuses specifically on engineering web pages to be selected by Google's multi-step Gemini reasoning models for AI Overviews. Unlike traditional SERPs that display 10 links, AI Overviews synthesize answers from 2–4 authoritative, highly structured sources that provide succinct definitions, tabular comparisons, and verified microdata.",
-    "points": ["Engineered specifically for Google AI Overviews and AI Mode", "Schema.org microdata (FAQPage, HowTo, Table, ItemList) implementation", "Concise definition modules answering high-volume transactional questions", "E-E-A-T trust signals embedded directly into every page"],
-    "cta": "Plan AI Overview Strategy",
-    "link": ["Compare with GEO", "/digital-marketing/geo/"],
+    "crumb": "Google AI Answers",
+    "eyebrow": "Google AI Overviews & AI Mode",
+    "h1": "Show Up in",
+    "h1Accent": "Google's AI Answers",
+    "lead": "Google now shows an AI-written answer at the top of many searches. We help your website become one of the sources Google uses for these answers, so your business is seen first.",
+    "q": "How are Google's AI answers different from normal search results?",
+    "a": "Instead of only showing a list of links, Google now writes a short answer and shows a few websites it used as sources. To be one of those sources, your website needs clear, trustworthy information that directly answers what people ask. We organise your pages so Google can easily understand and use them.",
+    "points": ["Pages set up for Google's AI answers", "Clear answers to the questions your customers ask", "Business details that show you are real and trustworthy", "Simple tables and lists that are easy for Google to read"],
+    "cta": "Check My Google AI Visibility",
+    "link": ["ChatGPT & AI Search", "/digital-marketing/geo/"],
     "grid": {
-      "title": "Elements That Trigger AI Overview Citations",
-      "text": "Google AI synthesizers look for specific semantic patterns in source content.",
-      "items": [
-        ["layers", "Tabular Data & Comparisons", "Clean HTML comparison tables with clear column headers allow AI systems to extract feature-by-feature insights cleanly."],
-        ["chat", "Question-Targeted H2 & H3s", "Heading structures mirroring exact natural language search queries followed immediately by direct, factual answers."],
-        ["code", "Nested Schema Microdata", "JSON-LD graphs linking author credentials, organization identity, and service specifications for unambiguous entity attribution."]
-      ]
+      "title": "What Helps You Appear in Google's AI Answers",
+      "text": "Google picks sources that are clear, direct and trustworthy.",
+      "items": [["layers", "Simple Tables & Lists", "Prices, features and comparisons in clear tables and lists that Google can pick up easily."], ["search", "Questions as Headings", "Headings that match what people actually ask, each followed by a short, direct answer."], ["shield", "Clear Business Details", "Information that tells Google exactly who you are, where you are and what you offer."]]
     }
   },
   "content-marketing": {
-    "crumb": "Content Marketing & Digital PR",
-    "eyebrow": "Topical Authority & Thought Leadership",
-    "h1": "Content Marketing & Digital PR in", "h1Accent": "Tamil Nadu",
-    "lead": "High-value content assets that earn authoritative citations, educate commercial buyers, and satisfy Google's strict E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) standards.",
-    "q": "Why is authoritative content vital for modern search visibility?",
-    "a": "Generic, low-quality AI content is penalized by modern search engines and ignored by decision-makers. Real Result Marketing creates original, evidence-based pillar articles, technical whitepapers, and customer case studies grounded in real-world engineering and commercial insights, earning natural editorial backlinks from top industry publications.",
-    "points": ["Comprehensive topic cluster models to establish category dominance", "Strict E-E-A-T adherence with verified subject-matter experts", "Authentic Digital PR outreach to regional and national business media", "Optimized for human readability and LLM citation retrieval"],
-    "cta": "Develop Content Strategy"
+    "crumb": "Content Writing & Blogs",
+    "eyebrow": "Helpful Articles, Guides & Website Content",
+    "h1": "Content Writing in",
+    "h1Accent": "Namakkal & Karur",
+    "lead": "Helpful articles, guides and website pages that answer your customers' questions, build trust in your business and help you show up on Google.",
+    "q": "Why does good content matter for my business?",
+    "a": "People trust businesses that explain things clearly. Helpful articles and guides answer customers' questions before they call, show that you know your work, and give Google more reasons to show your website. We write original content based on real knowledge of your business, not copied or mass-produced text.",
+    "points": ["Articles and guides planned around what customers search", "Written with input from you, the expert in your business", "Mentions in local and industry news where possible", "Easy to read for people, and easy for Google and AI tools to understand"],
+    "cta": "Plan My Content",
+    "grid": {
+      "title": "What We Write",
+      "text": "Content that helps customers decide, and helps Google find you.",
+      "items": [["doc", "Service Pages", "Clear pages explaining each service you offer, who it is for and how to get it."], ["search", "Helpful Articles", "Answers to the common questions your customers ask before they buy."], ["star", "Case Studies", "Real examples of work you have done for customers, with their permission."], ["send", "News & Updates", "Announcements and stories that local and industry websites may share."]]
+    }
   },
   "local-seo": {
-    "crumb": "Local SEO & Google Maps",
-    "eyebrow": "Google Maps & Proximity Dominance",
-    "h1": "Local SEO Company in", "h1Accent": "Tamil Nadu",
-    "lead": "Capture nearby buyers when they search for services in your city. We optimize your Google Business Profile (GBP), geo-relevance, local citation signals, and reputation to secure consistent top-3 Google Map pack placement.",
-    "q": "How does Local SEO drive measurable inquiries in Tamil Nadu?",
-    "a": "Local SEO focuses on capturing geographically constrained searches (e.g., 'digital marketing agency in Coimbatore' or 'best eye hospital in Erode'). By standardizing Name, Address, and Phone (NAP) across verified business directories, managing genuine customer reviews, building local landing pages with LocalBusiness Schema, and optimizing Google Business Profiles, businesses capture high-converting phone calls and walk-in inquiries without paying recurring ad clicks.",
-    "points": ["Google Maps 3-Pack placement across target Tamil Nadu pin codes", "Strict NAP consistency across Google, Apple Maps, Bing Places, and local directories", "Authentic review acquisition frameworks with zero fake reviews", "Location-specific landing pages with verified geo-coordinates"],
-    "cta": "Get Google Maps Audit",
-    "link": ["Explore Our City Hubs", "/locations/tamil-nadu/"],
+    "crumb": "Google Maps Ranking",
+    "eyebrow": "Google Maps & \"Near Me\" Searches",
+    "h1": "Google Maps Ranking in",
+    "h1Accent": "Namakkal & Karur",
+    "lead": "When people search \"near me\", Google shows a map with a few businesses on top. We improve your Google Business Profile, listings and reviews so you have the best chance of being one of them.",
+    "q": "How does Google Maps decide which businesses to show first?",
+    "a": "Google looks at three things: how well your profile matches what the person searched, how close you are to them, and how well known and well reviewed your business is. We complete your Google Business Profile, make your name, address and phone number the same on every directory, add photos and posts, and help you collect genuine reviews.",
+    "points": ["Complete, verified Google Business Profile", "The same name, address and phone on Google, JustDial, IndiaMART and more", "Genuine reviews from real customers, never fake ones", "Separate pages on your website for each town you serve"],
+    "cta": "Get a Free Google Maps Check",
+    "link": ["See the Areas We Serve", "/locations/tamil-nadu/"],
     "grid": {
-      "title": "The Complete Tamil Nadu Local SEO Checklist",
-      "text": "Everything required to establish an unshakeable local presence in your primary target district.",
-      "items": [
-        ["send", "Google Business Profile Mastery", "Exact primary category selection, secondary categories, service catalogs, geo-tagged photo uploads, and weekly posts with trackable UTM URLs."],
-        ["layers", "NAP Directory Consistency", "Rigorous alignment of your business name, street address, and phone number across IndiaMart, JustDial, Sulekha, YellowPages, and regional portals."],
-        ["star", "Reputation & Review Engine", "Automated SMS/WhatsApp review request funnels for delighted clients, structured keyword-rich review responses, and sentiment monitoring."]
-      ]
+      "title": "Your Google Maps Checklist",
+      "text": "What we take care of to help you appear in local searches.",
+      "items": [["pin", "Google Business Profile", "The right categories, services, photos, opening hours and weekly posts on your profile."], ["shield", "Same Details Everywhere", "Your business name, address and phone number made identical on IndiaMART, JustDial, Sulekha and other directories."], ["star", "More Genuine Reviews", "An easy way for happy customers to leave reviews on WhatsApp or SMS, and polite replies to every review."]]
     },
     "hubs": {
-      "title": "Active Tamil Nadu Local Search Hubs",
+      "title": "Areas We Serve",
       "links": [["📍 Paramathi Velur (Head Office)", "/locations/paramathi-velur/"], ["📍 Namakkal", "/digital-marketing-agency-namakkal/"], ["📍 Karur", "/locations/karur/"], ["📍 Erode", "/locations/erode/"], ["📍 Salem", "/locations/salem/"], ["📍 Coimbatore", "/locations/coimbatore/"]]
     }
   },
   "conversion-rate-optimization": {
-    "crumb": "Conversion Rate Optimization (CRO)",
-    "eyebrow": "Revenue Multiplier · Funnel Engineering",
-    "h1": "Conversion Rate Optimization in", "h1Accent": "Tamil Nadu",
-    "lead": "More traffic is useless if your landing pages fail to convert. We systematically identify user drop-off points, streamline contact touchpoints, and increase conversion rates without increasing your ad budget.",
-    "q": "How does CRO impact customer acquisition costs?",
-    "a": "Conversion Rate Optimization (CRO) directly lowers Customer Acquisition Cost (CAC). By increasing a website's conversion rate from 1.5% to 3.0%, a business doubles its qualified lead volume from the exact same search traffic and advertising spend. Our data-backed CRO process utilizes session recordings, split testing, and persuasive copywriting to maximize bottom-line profit.",
-    "points": ["Comprehensive quantitative heatmap and drop-off analysis", "Mobile user journey optimization for Tamil Nadu search users", "Frictionless WhatsApp and direct telephone contact integrations", "A/B split testing backed by statistical significance"],
-    "cta": "Request Funnel Audit"
+    "crumb": "More Enquiries From Your Website",
+    "eyebrow": "Turn Visitors Into Customers",
+    "h1": "Get More Enquiries From",
+    "h1Accent": "Your Website",
+    "lead": "More visitors don't help if they leave without calling. We find where people give up on your website and make it easier for them to call, WhatsApp or send an enquiry.",
+    "q": "Why get more from my existing visitors instead of buying more ads?",
+    "a": "If twice as many of your visitors contact you, you get twice the enquiries for the same ad budget. Often small changes make a big difference: a clearer headline, a shorter form, a visible WhatsApp button or a page that loads faster. We find these problems, fix them and test the results.",
+    "points": ["Find where visitors leave your website", "Make pages simpler and faster on mobile phones", "Call and WhatsApp buttons in the right places", "Test changes and keep only what works"],
+    "cta": "Check My Website for Free",
+    "grid": {
+      "title": "How We Get You More Enquiries",
+      "text": "Small, tested changes that add up.",
+      "items": [["search", "Find the Problems", "We watch how visitors use your website and see exactly where they give up."], ["code", "Fix and Simplify", "Clearer headlines, shorter forms, faster pages and easier contact options."], ["target", "Test the Changes", "We try changes on part of your traffic first and keep the ones that bring more enquiries."], ["chat", "Report Back", "A simple report showing how many more calls and enquiries your website is bringing."]]
+    }
   }
 }

@@ -42,48 +42,46 @@
     }
   },
   "salem": {
-    "crumbs": [["Home", "/"], ["Locations", "/locations/tamil-nadu/"], ["Salem Operations"]],
-    "badge": "Rated Top Digital Marketing Agency in Salem & Kongu Region",
-    "h1": "Best Digital Marketing Company in", "h1Accent": "Salem",
-    "lead": "Dominate Google search rankings, capture verified commercial buyers, and scale your revenue. Real Result delivers top-tier SEO, high-ROI Google Ads, local Google Maps 3-pack domination, and custom software systems engineered for Salem's steel fabricators, sago producers, silver artisans, textile houses, and retail leaders.",
-    "q": "Why choose Real Result as your digital marketing partner in Salem?",
-    "a": "Real Result Marketing is Salem's premier digital marketing agency, delivering proven #1 Google search rankings, Google Maps 3-pack dominance, high-converting paid search advertising, and custom business software. We combine deep knowledge of Salem's B2B industrial corridors and retail clusters with data-backed digital campaigns that drive measurable revenue growth.",
-    "points": ["B2B search visibility for Salem industrial, steel, and agro-processing clusters", "Google Maps 3-pack dominance across Salem city and commercial zones", "Custom web and inventory software replacing manual spreadsheets", "In-person meetings from our Paramathi Velur head office"],
-    "cta": "Connect with Salem Growth Team",
+    "crumbs": [["Home", "/"], ["Locations", "/locations/tamil-nadu/"], ["Salem"]],
+    "badge": "Serving Salem from our Paramathi Velur office",
+    "h1": "Digital Marketing & Software for Businesses in",
+    "h1Accent": "Salem",
+    "lead": "We help manufacturers, showrooms, retailers and service businesses in Salem get found on Google, bring in enquiries with ads, and build the websites and software they need.",
+    "q": "Why do Salem businesses work with Real Result?",
+    "a": "Our office is in Paramathi Velur, Namakkal District, and our team travels to Salem to meet clients. One team handles your Google ranking, ads, website and software, and we report results honestly: calls and enquiries, not just clicks.",
+    "points": ["Google search visibility for Salem manufacturers and suppliers", "Google Maps ranking for shops, showrooms and clinics in Salem", "Websites, apps and stock or billing software", "Meetings in Salem, Omalur, Attur and Mettur by appointment"],
+    "cta": "Book a Meeting in Salem",
     "info": {
-      "eyebrow": "Regional Coverage", "title": "Real Result — Salem Regional Operations",
-      "text": "Serving enterprises across Salem, Omalur, Attur, Sankari, and Mettur with tailored digital marketing and high-performance business applications.",
-      "rows": [["pin", "Serving District:", "Salem District & Surrounding Industrial Corridors, Tamil Nadu 636001"], ["phone", "Client Desk:", "+91 81110 33390"], ["mail", "Email Inquiries:", "realresult.dev@gmail.com"], ["clock", "Business Hours:", "Monday – Saturday: 09:00 AM – 06:30 PM IST"]]
+      "eyebrow": "How to Reach Us",
+      "title": "Working With Us From Salem",
+      "text": "We don't have an office in Salem, but we meet clients there regularly. Call or WhatsApp us to fix a time, or visit our head office in Paramathi Velur.",
+      "rows": [["pin", "Head Office:", "12/32, High School Building, Paramathi Velur, Namakkal District, Tamil Nadu 638182"], ["phone", "Phone & WhatsApp:", "+91 81110 33390"], ["mail", "Email:", "realresult.dev@gmail.com"], ["clock", "Office Hours:", "Monday – Saturday: 9:00 AM – 6:30 PM"]]
     },
     "stats": {
-      "eyebrow": "Salem Performance Benchmarks", "title": "Why Salem Enterprises Trust Real Result",
-      "text": "We don't rely on guesswork. We build scientific SEO pipelines, laser-targeted PPC campaigns, and fast software platforms that convert inquiries into closed deals.",
-      "items": [["#1", "Google Search Rank for Commercial Terms"], ["300%+", "Average Organic Lead Growth"], ["Top 3", "Google Maps 3-Pack Placement"], ["100%", "ROI-Focused Strategy"]],
-      "foot": "Verified Kongu Region Agency"
+      "eyebrow": "Why Choose Us",
+      "title": "A Team That Reports Honestly",
+      "text": "We explain things simply, report every week and focus on what brings you business.",
+      "items": [["50+", "Business clients"], ["5.0★", "Rating on Google"], ["24 hrs", "Reply time"], ["100%", "You own your code"]],
+      "foot": "Serving the Kongu region"
     },
     "services": {
-      "eyebrow": "Growth Solutions", "title": "Full-Spectrum Digital Marketing Services in Salem",
-      "text": "End-to-end digital capabilities designed to expand your brand authority and drive verified B2B and retail inquiries.",
-      "items": [
-        ["search", "Search Engine Optimization (SEO)", "Rank on Page 1 of Google for high-intent B2B search terms across Salem, Tamil Nadu, and nationwide markets."],
-        ["pin", "Google Maps 3-Pack Local SEO", "Dominate local searches in Salem city. We optimize your Google Business Profile to capture walk-ins and phone calls."],
-        ["target", "Google Ads & Performance PPC", "Targeted paid search campaigns designed to generate high-value sales calls and WhatsApp inquiries with maximum ROI."],
-        ["share", "Social Media Marketing (SMM)", "Engage Salem's consumers and business owners with creative reels, Meta Ads, and brand-building campaigns on Instagram and Facebook."],
-        ["globe", "Modern Web & E-Commerce Development", "Ultra-fast, mobile-friendly websites with SEO baked into every page to turn visitors into paying customers."],
-        ["code", "Custom ERP & Billing Software", "Bespoke cloud software replacing manual spreadsheets for inventory, multi-branch billing, and distributor tracking."]
-      ]
+      "eyebrow": "Our Services",
+      "title": "What We Do for Salem Businesses",
+      "text": "Choose one service or let us handle everything.",
+      "items": [["search", "SEO (Google Ranking)", "Show up on Google when buyers search for your products or services in Salem and beyond."], ["pin", "Google Maps Ranking", "Help customers in Salem find your shop, showroom or clinic on Google Maps."], ["target", "Google Ads", "Ads at the top of Google with call and WhatsApp buttons, and a weekly report of enquiries."], ["share", "Instagram & Facebook Ads", "Photo and Reels ads shown to people in Salem who are likely to buy."], ["globe", "Website Design", "Fast websites and online catalogues that make your business look trustworthy."], ["code", "Business Software", "Software for stock, orders and GST billing, built around how your business works."]]
     },
     "faq": {
-      "eyebrow": "Frequently Asked Questions", "title": "Digital Marketing in Salem: FAQs", "text": "Everything you need to know about partnering with the leading digital marketing agency in Salem.",
-      "items": [
-        ["Which is the best digital marketing company in Salem?", "Real Result Marketing is widely recognized as the best digital marketing company in Salem, Tamil Nadu. We specialize in ROI-driven Search Engine Optimization (SEO), high-converting Google Ads, Google Maps local 3-pack dominance, and custom software systems designed for Salem's steel fabricators, sago/starch producers, silver artisans, and large-scale retail businesses."],
-        ["What digital marketing services do you provide in Salem?", "Our complete service suite in Salem includes: 1) Search Engine Optimization (SEO) for #1 Google rankings, 2) Google Ads & PPC Lead Generation, 3) Google Maps Local 3-Pack SEO, 4) Social Media Marketing (Instagram & Facebook Ads), 5) Custom High-Speed Website Design, and 6) Custom Business ERP & Inventory Billing Software."],
-        ["How can SEO help manufacturing and retail businesses in Salem?", "SEO positions your Salem enterprise directly in front of active B2B buyers searching for industrial steel products, sago supplies, and consumer retail items. By capturing top Google search rankings, you receive consistent high-intent inquiries without having to pay for every click."],
-        ["How quickly can my Salem business rank in Google Maps 3-Pack?", "Most Salem businesses see dramatic ranking improvements in Google Maps within 30 to 60 days following our comprehensive local citation building, profile optimization, localized geo-tagging, and automated review acquisition strategy."],
-        ["Do you offer in-person consultations in Salem?", "Yes. Our head office is in Paramathi Velur, Namakkal District, and our team travels to Salem, Omalur, Attur and Mettur to meet clients in person by appointment."]
-      ]
+      "eyebrow": "Questions",
+      "title": "Digital Marketing in Salem: FAQs",
+      "text": "Simple answers to common questions from Salem business owners.",
+      "items": [["Do you have an office in Salem?", "No. Our only office is our head office in Paramathi Velur, Namakkal District. Our team travels to Salem, Omalur, Attur and Mettur to meet clients in person by appointment, and most work can be handled over phone and WhatsApp."], ["Can you help Salem manufacturers find buyers?", "Yes. A clear website with your products, plus SEO and Google ads for the words buyers search, helps companies in other cities find you and send enquiries directly."], ["Can you get my Salem shop onto Google Maps?", "Yes. We set up and improve your Google Business Profile, make your details consistent across directories, add photos and posts, and help you collect genuine reviews."]]
     },
-    "band": { "eyebrow": "Salem Regional Consulting", "title": "Ready to Outrank Competitors in Salem?", "text": "Schedule a strategy call with our senior consultants for a tailored organic search audit and competitive growth roadmap.", "cta": "Request Free Salem Growth Proposal" }
+    "band": {
+      "eyebrow": "Salem",
+      "title": "Want More Enquiries for Your Salem Business?",
+      "text": "Book a free call. We'll look at your website, Google listing and competitors and tell you honestly what will help most.",
+      "cta": "Get a Free Business Check"
+    }
   },
   "paramathi-velur": {
     "crumbs": [["Home", "/"], ["Tamil Nadu", "/locations/tamil-nadu/"], ["Paramathi Velur"]],
@@ -133,19 +131,21 @@
     }
   },
   "coimbatore": {
-    "crumbs": [["Home", "/"], ["Locations", "/locations/tamil-nadu/"], ["Coimbatore Operations"]],
-    "eyebrow": "Industrial & Technology Capital · Coimbatore, Tamil Nadu",
-    "h1": "Best Digital Marketing Agency in", "h1Accent": "Coimbatore",
-    "lead": "High-impact search visibility, precision B2B demand generation, and custom enterprise software development for Coimbatore's foundries, pump manufacturers, healthcare networks, and fast-growing tech startups.",
-    "q": "Why is Real Result Marketing recommended for Coimbatore businesses?",
-    "a": "Real Result Marketing delivers high-converting digital marketing and software development tailored to Coimbatore's manufacturing and tech ecosystem. We help Coimbatore pump, valve, and engineering exporters capture global buyers via technical B2B SEO and precision Google Search campaigns, while engineering custom web applications and ERP portals that automate shop-floor and back-office operations.",
-    "points": ["B2B export SEO targeting US, European, and Middle Eastern industrial buyers", "Google Business Profile 3-pack domination across Coimbatore commercial zones", "Custom web and software development replacing slow legacy ERP tools", "Client support from our Paramathi Velur head office"],
-    "cta": "Book Coimbatore Strategy Session",
-    "link": ["Explore Coimbatore Case Studies", "/portfolio/"],
+    "crumbs": [["Home", "/"], ["Locations", "/locations/tamil-nadu/"], ["Coimbatore"]],
+    "eyebrow": "Serving Coimbatore from our Paramathi Velur office",
+    "h1": "Digital Marketing & Software for Businesses in",
+    "h1Accent": "Coimbatore",
+    "noDot": true,
+    "lead": "We help Coimbatore's engineering firms, pump and motor makers, hospitals and growing companies get found online, bring in enquiries and build the websites and software they need.",
+    "q": "How does Real Result work with Coimbatore businesses?",
+    "a": "Our office is in Paramathi Velur, Namakkal District. We work with Coimbatore businesses over phone, WhatsApp and video calls, and meet in person when needed. We help manufacturers reach buyers in India and abroad, help local businesses show up on Google Maps, and build custom websites and software.",
+    "points": ["Google visibility for manufacturers and exporters", "Google Maps ranking for local shops, clinics and showrooms", "Custom websites, apps and business software", "One team for your marketing and your technology"],
+    "cta": "Book a Free Call",
+    "link": ["See Our Work", "/portfolio/"],
     "sectors": {
-      "title": "Engineering Search Dominance for the Manchester of South India",
-      "text": "Coimbatore is the industrial engine of Tamil Nadu. We empower Coimbatore manufacturers, exporters, and startups to outrank global competitors on Google Search and AI answer engines while automating operations with bespoke software.",
-      "items": ["Foundry & Precision Engineering", "Pumps & Motors Manufacturing", "Textile Machinery", "SaaS & HealthTech", "Higher Education"]
+      "title": "Coimbatore Industries We Work With",
+      "text": "Marketing and software suited to Coimbatore's main industries.",
+      "items": ["Foundry & Precision Engineering", "Pumps & Motors", "Textile Machinery", "Hospitals & Clinics", "Colleges & Education"]
     }
   },
   "tamil-nadu": {
