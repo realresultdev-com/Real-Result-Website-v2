@@ -55,8 +55,8 @@ const PAGES = {
   },
   // Office page: supports the Namakkal home instead of competing with it for the same query.
   '/locations/namakkal/': {
-    title: 'Real Result Namakkal Office | Services & Service Areas',
-    description: 'Real Result in Namakkal District: office details, services, client work and the Namakkal areas we cover, from Tiruchengode and Rasipuram to Paramathi Velur.',
+    title: 'Digital Marketing Services in Namakkal District | Real Result',
+    description: 'SEO, Google Maps ranking, ads, websites and software for businesses across Namakkal District, from Tiruchengode and Rasipuram to our Paramathi Velur office.',
   },
   '/locations/paramathi-velur/': {
     title: 'Digital Marketing Agency in Paramathi Velur | Real Result',

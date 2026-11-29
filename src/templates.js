@@ -24,11 +24,11 @@ const crumbs = (items) => `<nav class="crumbs" aria-label="Breadcrumb"><a href="
 
 const summary = (q, a, points) => `
       <div class="exec">
-        <span class="exec-tag"><i>${icon('doc')}</i>Executive Summary</span>
+        <span class="exec-tag"><i>${icon('doc')}</i>In Short</span>
         <h2>${esc(q)}</h2>
         <p>${esc(a)}</p>
         <ul>${points.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
-        <footer><span>Entity: Real Result Marketing</span><span>Real Result Enterprise Discovery Standards (Erode, Tamil Nadu)</span></footer>
+        <footer><span>Real Result Marketing</span><span>Head office: Paramathi Velur, Namakkal District</span></footer>
       </div>`;
 
 const ctaRow = (cta, link) => `

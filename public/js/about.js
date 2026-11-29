@@ -51,7 +51,7 @@ const profiles = [
   ['YouTube', 'Official Channel', 'https://www.youtube.com/channel/UCicDHwdRdTSOdJSwpFXkuSg', '#ff0000', '<svg><use href="#s-yt"/></svg>'],
   ['X (Twitter)', '@RealResult_in', 'https://x.com/RealResult_in', '#000', '<svg><use href="#s-x"/></svg>'],
   ['Facebook', 'Official Page', 'https://www.facebook.com/people/Real-Result-Marketing-Digital-Ads-Expert/61585261640135/', '#1877f2', '<svg><use href="#s-fb"/></svg>'],
-  ['WhatsApp', 'Direct Specialist Desk', 'https://wa.me/918111033390', '#25d366', '<svg><use href="#i-phone"/></svg>'],
+  ['WhatsApp', 'Chat with us', 'https://wa.me/918111033390', '#25d366', '<svg><use href="#i-phone"/></svg>'],
   ['Reddit', 'u/Real_Result_in', 'https://www.reddit.com/user/Real_Result_in/', '#ff4500', '●'],
   ['Medium', '@realresult.dev', 'https://medium.com/@realresult.dev', '#000', '●●'],
   ['Quora', 'Real Result Insights', 'https://www.quora.com/profile/Real-Result-1', '#b92b27', 'Q'],

@@ -106,9 +106,9 @@ for (const [slug, d] of Object.entries(data('locations'))) { write(`/locations/$
 const namakkal = fs.readFileSync(path.join(SRC, 'pages', 'locations', 'namakkal', 'index.html'), 'utf8');
 const hero = (badge, h1, lead) => namakkal.replace('<!--BADGE-->', badge).replace('<!--H1-->', h1).replace('<!--LEAD-->', lead);
 write('/locations/namakkal/', hero(
-  'Rated #1 Digital Marketing Agency in Namakkal &amp; Paramathi Velur',
-  'Best Digital Marketing<br><span class="gold-accent grad">Company in Namakkal.</span>',
-  "Dominate Google search results, capture verified commercial buyers nationwide, and accelerate your business growth with Tamil Nadu's premier digital marketing &amp; application engineering agency."));
+  'Head office in Paramathi Velur, Namakkal District',
+  'Digital Marketing<br><span class="gold-accent grad">Across Namakkal District.</span>',
+  'From Namakkal town to Tiruchengode, Rasipuram and Paramathi Velur, we help local businesses get found on Google, run ads that bring real calls, and build the websites and software they need.'));
 // /digital-marketing-agency-namakkal/ is the Namakkal home page, built from src/pages like any other page.
 
 const reviewUrl = 'https://search.google.com/local/writereview?placeid=ChIJCeVk0hrVqzsRp7foI1ppMUo';
