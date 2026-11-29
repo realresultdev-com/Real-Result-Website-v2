@@ -1,0 +1,138 @@
+{
+  "seo": {
+    "crumb": "Search Engine Optimization (SEO)",
+    "eyebrow": "Organic Search Dominance · Tamil Nadu",
+    "h1": "SEO Agency in", "h1Accent": "Tamil Nadu",
+    "lead": "High-intent organic search rankings engineered through technical precision, programmatic content architecture, and white-hat domain authority. Built to capture buyers at the exact moment of commercial intent.",
+    "q": "What sets Real Result Marketing's SEO services apart in Tamil Nadu?",
+    "a": "Real Result Marketing is an engineering-first SEO company and digital marketing agency based in Tamil Nadu, serving businesses across Salem, Erode, Namakkal, Paramathi Velur, and Coimbatore. We solve critical technical bottlenecks—Core Web Vitals, JavaScript hydration, crawl budget optimization, and programmatic topic clustering—combined with authoritative digital PR, delivering predictable top-tier Google rankings without deceptive or spam tactics.",
+    "points": ["Exclusively 100% white-hat, sustainable search methodologies", "Advanced Core Web Vitals and crawlability engineering", "Intent-driven keyword clustering mapped directly to commercial revenue", "Transparent monthly reporting via Google Search Console and analytics"],
+    "cta": "Request Free SEO Audit",
+    "link": ["View SEO Case Studies", "/portfolio/"],
+    "grid": {
+      "title": "Our Systematic SEO Framework",
+      "text": "We do not guess. Every optimization is executed against rigorous search engine quality evaluator guidelines.",
+      "items": [
+        ["code", "Deep Technical Audit", "Resolution of crawl bottlenecks, internal redirect chains, index bloat, schema markup flaws, and sub-second Core Web Vitals optimization."],
+        ["cpu", "Topical Authority & Mapping", "Complete keyword clustering that models buyer journey intent—answering transactional, commercial, and informational queries ahead of competitors."],
+        ["globe", "On-Page & Microdata", "Crafting semantic HTML5 structures, targeted H1-H3 hierarchies, direct-answer summary snippets, and verified Schema.org JSON-LD microdata."],
+        ["shield", "Digital PR & Authority", "Earning editorial backlinks, brand citations, and industry mentions from authentic publications across Tamil Nadu and global industry media."]
+      ]
+    },
+    "related": {
+      "title": "Related Capabilities in Digital Marketing",
+      "text": "Explore connected search and paid acquisition channels.",
+      "links": [["Local SEO & Maps →", "/digital-marketing/local-seo/"], ["Generative Engine Optimization (GEO) →", "/digital-marketing/geo/"], ["Google Ads PPC →", "/digital-marketing/google-ads/"]]
+    },
+    "band": {
+      "title": "Stop Losing Search Traffic to Competitors",
+      "text": "Connect with our SEO engineering team in Erode. We will review your current domain, uncover keyword gaps, and build your organic ranking roadmap.",
+      "cta": "Book Search Strategy Session"
+    }
+  },
+  "geo": {
+    "crumb": "Generative Engine Optimization (GEO)",
+    "eyebrow": "The Next Frontier of Search · AI Model Visibility",
+    "h1": "Generative Engine Optimization", "h1Accent": "(GEO)",
+    "lead": "When prospective clients ask ChatGPT, Perplexity, or Gemini to recommend the top provider in your industry, will your brand be cited? We structure your entity signals, factual datasets, and digital authority to secure AI engine recommendations.",
+    "q": "What is Generative Engine Optimization (GEO)?",
+    "a": "Generative Engine Optimization (GEO) is the practice of optimizing digital content and entity signals to be accurately discovered, cited, and recommended by Large Language Models (LLMs) and generative search engines—including ChatGPT Search, Perplexity AI, Google AI Mode, and Claude. GEO relies on concise definitions, authoritative third-party entity corroboration, structured tables, first-party proof, and comprehensive FAQ microdata.",
+    "points": ["Guaranteed indexability for AI crawlers including OAI-SearchBot and PerplexityBot", "Entity resolution: ensuring AI models clearly know your exact services and locations", "Direct answer formatting tailored for LLM Retrieval-Augmented Generation (RAG)", "Digital PR designed to generate authentic cross-web AI citations"],
+    "cta": "Schedule GEO Assessment",
+    "link": ["Explore AI Search & AIO Guide", "/digital-marketing/aio/"],
+    "grid": {
+      "title": "How We Make Brands Discoverable to AI",
+      "text": "LLMs do not rank keywords; they evaluate factual consensus, source reliability, and semantic clarity.",
+      "items": [
+        ["globe", "Entity Authority & Knowledge Graph", "We align your business identity across corporate registries, industry directories, and Knowledge Graph nodes to establish unequivocal entity clarity for LLM training and retrieval."],
+        ["chat", "RAG-Friendly Direct Answers", "Structuring core web pages with immediate 40–80 word direct answer summaries, technical comparison tables, and bulleted workflows that AI retrieval parsers extract effortlessly."],
+        ["shield", "Citable Evidence & Case Studies", "Publishing verifiable case studies with quantified metrics, named methodologies, and authentic client outcomes that AI models cite as factual proof in user conversations."]
+      ]
+    }
+  },
+  "google-ads": {
+    "crumb": "Google Ads & PPC",
+    "eyebrow": "High-Intent Commercial Paid Acquisition",
+    "h1": "Google Ads & PPC Management in", "h1Accent": "Tamil Nadu",
+    "lead": "Capture ready-to-buy customers with precision Google Search, Shopping, and Remarketing campaigns. We eliminate wasted ad spend through negative keyword sculpting, conversion tracking, and high-converting dedicated landing pages.",
+    "q": "Why choose Real Result Marketing for Google Ads in Tamil Nadu?",
+    "a": "Many businesses waste 40–60% of their Google Ads budget on broad-match queries and unqualified clicks. Real Result Marketing builds granular single-theme ad groups, enforces strict negative keyword lists, implements offline conversion tracking, and designs bespoke landing pages that consistently achieve above-average Quality Scores, resulting in lower cost-per-click and higher profit margins.",
+    "points": ["Laser-targeted B2B and consumer Google Search campaigns", "Advanced Dynamic Number Insertion (DNI) call tracking", "Bespoke conversion-optimized landing pages included", "Transparent ad spend management with direct client billing access"],
+    "cta": "Request PPC Audit",
+    "link": ["View ROAS Results", "/portfolio/"]
+  },
+  "social-media-marketing": {
+    "crumb": "Social Media Marketing",
+    "eyebrow": "Full-Funnel Paid Social & Brand Authority",
+    "h1": "Social Media Marketing in", "h1Accent": "Tamil Nadu",
+    "lead": "Transform social engagement into qualified revenue. We combine creative storytelling, Tamil Nadu regional cultural nuances, and data-driven Meta and LinkedIn audience targeting to build brand loyalty and predictable commercial lead pipelines.",
+    "q": "What is Real Result's Social Media Strategy for Tamil Nadu businesses?",
+    "a": "We develop creative assets tailored to Tamil Nadu's diverse consumer and business landscapes. From LinkedIn thought leadership campaigns for Coimbatore, Salem, and Erode manufacturing and industrial firms to high-velocity Instagram and Facebook direct-response funnels for retail, poultry, and consumer brands in Namakkal and Paramathi Velur, our performance social strategy turns impressions into measurable customer inquiries.",
+    "points": ["B2B LinkedIn lead generation targeting executive decision-makers", "High-converting Meta (Instagram & Facebook) catalog and lead ad funnels", "Authentic Tamil Nadu regional creative direction and video production", "Multi-touch attribution tracking to measure true customer acquisition cost (CAC)"],
+    "cta": "Plan Social Campaign"
+  },
+  "aio": {
+    "crumb": "AI Search Optimization (AIO)",
+    "eyebrow": "Google AI Overviews & Algorithmic Synthesis",
+    "h1": "AI Search Optimization", "h1Accent": "(AIO)",
+    "lead": "Google search results are increasingly dominated by AI Overviews and synthesized answers. We optimize your website's content layout, schema microdata, and answer structures to secure prominent inclusion in Google's generative answer panels.",
+    "q": "What is the difference between AIO and Traditional Search?",
+    "a": "AI Search Optimization (AIO) focuses specifically on engineering web pages to be selected by Google's multi-step Gemini reasoning models for AI Overviews. Unlike traditional SERPs that display 10 links, AI Overviews synthesize answers from 2–4 authoritative, highly structured sources that provide succinct definitions, tabular comparisons, and verified microdata.",
+    "points": ["Engineered specifically for Google AI Overviews and AI Mode", "Schema.org microdata (FAQPage, HowTo, Table, ItemList) implementation", "Concise definition modules answering high-volume transactional questions", "E-E-A-T trust signals embedded directly into every page"],
+    "cta": "Plan AI Overview Strategy",
+    "link": ["Compare with GEO", "/digital-marketing/geo/"],
+    "grid": {
+      "title": "Elements That Trigger AI Overview Citations",
+      "text": "Google AI synthesizers look for specific semantic patterns in source content.",
+      "items": [
+        ["layers", "Tabular Data & Comparisons", "Clean HTML comparison tables with clear column headers allow AI systems to extract feature-by-feature insights cleanly."],
+        ["chat", "Question-Targeted H2 & H3s", "Heading structures mirroring exact natural language search queries followed immediately by direct, factual answers."],
+        ["code", "Nested Schema Microdata", "JSON-LD graphs linking author credentials, organization identity, and service specifications for unambiguous entity attribution."]
+      ]
+    }
+  },
+  "content-marketing": {
+    "crumb": "Content Marketing & Digital PR",
+    "eyebrow": "Topical Authority & Thought Leadership",
+    "h1": "Content Marketing & Digital PR in", "h1Accent": "Tamil Nadu",
+    "lead": "High-value content assets that earn authoritative citations, educate commercial buyers, and satisfy Google's strict E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) standards.",
+    "q": "Why is authoritative content vital for modern search visibility?",
+    "a": "Generic, low-quality AI content is penalized by modern search engines and ignored by decision-makers. Real Result Marketing creates original, evidence-based pillar articles, technical whitepapers, and customer case studies grounded in real-world engineering and commercial insights, earning natural editorial backlinks from top industry publications.",
+    "points": ["Comprehensive topic cluster models to establish category dominance", "Strict E-E-A-T adherence with verified subject-matter experts", "Authentic Digital PR outreach to regional and national business media", "Optimized for human readability and LLM citation retrieval"],
+    "cta": "Develop Content Strategy"
+  },
+  "local-seo": {
+    "crumb": "Local SEO & Google Maps",
+    "eyebrow": "Google Maps & Proximity Dominance",
+    "h1": "Local SEO Company in", "h1Accent": "Tamil Nadu",
+    "lead": "Capture nearby buyers when they search for services in your city. We optimize your Google Business Profile (GBP), geo-relevance, local citation signals, and reputation to secure consistent top-3 Google Map pack placement.",
+    "q": "How does Local SEO drive measurable inquiries in Tamil Nadu?",
+    "a": "Local SEO focuses on capturing geographically constrained searches (e.g., 'digital marketing agency in Coimbatore' or 'best eye hospital in Erode'). By standardizing Name, Address, and Phone (NAP) across verified business directories, managing genuine customer reviews, building local landing pages with LocalBusiness Schema, and optimizing Google Business Profiles, businesses capture high-converting phone calls and walk-in inquiries without paying recurring ad clicks.",
+    "points": ["Google Maps 3-Pack placement across target Tamil Nadu pin codes", "Strict NAP consistency across Google, Apple Maps, Bing Places, and local directories", "Authentic review acquisition frameworks with zero fake reviews", "Location-specific landing pages with verified geo-coordinates"],
+    "cta": "Get Google Maps Audit",
+    "link": ["Explore Our City Hubs", "/locations/tamil-nadu/"],
+    "grid": {
+      "title": "The Complete Tamil Nadu Local SEO Checklist",
+      "text": "Everything required to establish an unshakeable local presence in your primary target district.",
+      "items": [
+        ["send", "Google Business Profile Mastery", "Exact primary category selection, secondary categories, service catalogs, geo-tagged photo uploads, and weekly posts with trackable UTM URLs."],
+        ["layers", "NAP Directory Consistency", "Rigorous alignment of your business name, street address, and phone number across IndiaMart, JustDial, Sulekha, YellowPages, and regional portals."],
+        ["star", "Reputation & Review Engine", "Automated SMS/WhatsApp review request funnels for delighted clients, structured keyword-rich review responses, and sentiment monitoring."]
+      ]
+    },
+    "hubs": {
+      "title": "Active Tamil Nadu Local Search Hubs",
+      "links": [["📍 Erode Headquarters", "/locations/erode/"], ["📍 Namakkal Hub", "/locations/namakkal/"], ["📍 Paramathi Velur Desk", "/locations/paramathi-velur/"], ["📍 Salem Regional Hub", "/locations/salem/"], ["📍 Coimbatore Center", "/locations/coimbatore/"]]
+    }
+  },
+  "conversion-rate-optimization": {
+    "crumb": "Conversion Rate Optimization (CRO)",
+    "eyebrow": "Revenue Multiplier · Funnel Engineering",
+    "h1": "Conversion Rate Optimization in", "h1Accent": "Tamil Nadu",
+    "lead": "More traffic is useless if your landing pages fail to convert. We systematically identify user drop-off points, streamline contact touchpoints, and increase conversion rates without increasing your ad budget.",
+    "q": "How does CRO impact customer acquisition costs?",
+    "a": "Conversion Rate Optimization (CRO) directly lowers Customer Acquisition Cost (CAC). By increasing a website's conversion rate from 1.5% to 3.0%, a business doubles its qualified lead volume from the exact same search traffic and advertising spend. Our data-backed CRO process utilizes session recordings, split testing, and persuasive copywriting to maximize bottom-line profit.",
+    "points": ["Comprehensive quantitative heatmap and drop-off analysis", "Mobile user journey optimization for Tamil Nadu search users", "Frictionless WhatsApp and direct telephone contact integrations", "A/B split testing backed by statistical significance"],
+    "cta": "Request Funnel Audit"
+  }
+}

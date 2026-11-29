@@ -1,0 +1,915 @@
+{
+ "healthcare": {
+  "title": "Digital Marketing Agency for Healthcare in India",
+  "lead": "Elevate your hospital, clinic, or medical practice with ethical patient acquisition. We engineer high-intent symptom and treatment search dominance, doctor reputation moats, and frictionless WhatsApp appointment scheduling.",
+  "image": "photos/healthcare.jpg",
+  "imageAlt": "Doctor consulting patient in modern healthcare clinic",
+  "stats": [
+   [
+    "+340%",
+    "Patient Inquiries Growth"
+   ],
+   [
+    "4.9★",
+    "Average Doctor Rating"
+   ],
+   [
+    "-42%",
+    "Cost Per Qualified Patient"
+   ],
+   [
+    "100%",
+    "Ethics & HIPAA Adherence"
+   ]
+  ],
+  "tagLabel": "Practices We Scale:",
+  "tags": [
+   "Hospitals",
+   "Dermatology",
+   "Dental Centers",
+   "IVF & Fertility",
+   "Diagnostic Chains",
+   "Doctors"
+  ],
+  "fwTitle": "Role of Digital Marketing in Healthcare",
+  "fwText": "Healthcare providers cannot rely on traditional word-of-mouth alone. Today, over 85% of patients evaluate doctors and hospital credentials online before booking a consultation. Our strategic framework ensures your medical practice commands authority, trust, and patient engagement.",
+  "pillars": [
+   [
+    "Comprehensive Online Presence",
+    "From advanced medical SEO to Google Business Profile dominance, we ensure potential patients find your hospitals, clinics, and specialists at the exact moment they search for symptoms, treatments, or second opinions."
+   ],
+   [
+    "Engaging Content Creation",
+    "In healthcare, educating and informing patients is paramount. Our medical content creators translate complex procedures and treatments into empathetic, accessible blogs, video guides, and doctor interview reels."
+   ],
+   [
+    "Patient-Centric Approach",
+    "Understanding the supreme importance of patient trust, we optimize digital platforms to enhance the patient journey—from frictionless online appointment booking and WhatsApp consultation desks to post-visit care follow-ups."
+   ],
+   [
+    "Data-Driven Insights",
+    "We never run marketing blindly. We deploy privacy-first analytics and transparent dashboards tracking cost-per-patient-inquiry, appointment confirmation rates, and treatment-specific ROAS."
+   ],
+   [
+    "Compliance and Security",
+    "Healthcare marketing demands rigorous adherence to medical advertising regulations, MCI/NMC guidelines, and patient data privacy standards. Every campaign and landing page is built to maintain uncompromising legal integrity."
+   ],
+   [
+    "Doctor & Clinic Reputation Management",
+    "A physician's reputation is their strongest asset. We systematically build authentic 5-star Google review velocity, manage patient feedback sentiment, and showcase verified patient recovery journeys."
+   ]
+  ],
+  "segTitle": "Healthcare Segments We Scale",
+  "segText": "Dedicated patient acquisition protocols customized for each medical specialty.",
+  "segments": [
+   [
+    "Multi-Specialty & Super-Specialty Hospitals",
+    "Full-funnel digital dominance across orthopedics, cardiology, oncology, IVF, and neurology with high-intent patient acquisition."
+   ],
+   [
+    "Private Clinics & Individual Specialists",
+    "Doctor personal branding, localized Google 3-Pack rankings, and direct-to-WhatsApp appointment scheduling."
+   ],
+   [
+    "Dermatology, Aesthetics & Cosmetology",
+    "Visual before-and-after storytelling, high-ROAS Meta campaigns, and influencer-led medical credibility."
+   ],
+   [
+    "Dental Clinics & Implant Centers",
+    "High-ticket dental implant funnels, clear aligner campaigns, and automated SMS/WhatsApp recall workflows."
+   ],
+   [
+    "Diagnostic Labs & Pathology Chains",
+    "Home sample collection booking funnels, seasonal checkup package promotions, and localized geo-fencing."
+   ],
+   [
+    "Telehealth & HealthTech Startups",
+    "App install scaling, nationwide paid search campaigns, and digital doctor consultation onboarding funnels."
+   ]
+  ],
+  "faqTitle": "Healthcare Marketing FAQs",
+  "faqText": "Common questions about medical ethics, patient acquisition, and local healthcare rankings.",
+  "faqs": [
+   [
+    "Why is digital marketing important for healthcare providers?",
+    "Digital marketing is crucial for healthcare providers to reach and engage with their target audience in the online space. It enhances brand visibility, educates patients about conditions and treatment options, and fosters trust, ultimately driving patient acquisition and long-term retention."
+   ],
+   [
+    "What specific digital marketing strategies work best for healthcare organizations?",
+    "Effective strategies include search engine optimization (SEO) for organic treatment discovery, high-intent Google Ads for urgent medical needs, content marketing to provide empathetic and authoritative information, social media to humanize doctors, online reputation management to build trust, and targeted advertising across specific geographical catchment areas."
+   ],
+   [
+    "How can digital marketing improve patient engagement in the healthcare industry?",
+    "Digital marketing enhances patient engagement by providing informative educational content, facilitating two-way communication through WhatsApp and social media, and utilizing frictionless booking portals for instant appointments. Personalized email reminders and preventive care resources also create lasting bonds with patients."
+   ],
+   [
+    "How can healthcare providers use social media effectively in their digital marketing strategy?",
+    "Social media is best used to share doctor tips, showcase patient recovery stories (with full consent), address common health myths, and highlight hospital accreditations. It humanizes the clinical brand, calms patient anxiety, and establishes medical professionals as trusted authorities in their community."
+   ],
+   [
+    "Is it important for healthcare providers to invest in mobile-friendly websites?",
+    "Over 85% of healthcare searches occur on smartphones, often during moments of urgency. A mobile-friendly, lightning-fast website ensures patients can immediately find doctor credentials, read reviews, tap to call, or book an appointment without friction."
+   ],
+   [
+    "How can healthcare organizations ensure compliance with privacy regulations in digital marketing?",
+    "Healthcare marketers must adhere strictly to patient confidentiality laws (such as HIPAA, DISHA, and NMC guidelines in India). We never use invasive tracking on sensitive medical diagnosis pages, ensure all patient consent forms are documented for testimonials, and utilize encrypted data transmission for all lead forms."
+   ]
+  ],
+  "ctaTitle": "Ready to Accelerate Your Healthcare Practice?",
+  "ctaText": "Book an initial patient growth consultation with our specialized healthcare digital team."
+ },
+ "b2b": {
+  "title": "B2B Digital Marketing & Growth Engineering Agency",
+  "lead": "Turn complex sales cycles into qualified enterprise pipeline. We combine LinkedIn Account-Based Marketing (ABM), programmatic B2B search, and revenue attribution.",
+  "image": "photos/b2b.jpg",
+  "imageAlt": "B2B enterprise corporate strategy meeting",
+  "stats": [
+   [
+    "+210%",
+    "MQL to SQL Conversion"
+   ],
+   [
+    "78%",
+    "Target Account Engagement"
+   ],
+   [
+    "-35%",
+    "Customer Acquisition Cost"
+   ],
+   [
+    "+45%",
+    "Average Deal Size Growth"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "LinkedIn ABM Campaigns",
+   "B2B Commercial Intent SEO",
+   "Executive Ghostwriting & Thought Leadership",
+   "HubSpot & CRM Full-Funnel Automation",
+   "High-Value Lead Magnets & Whitepapers",
+   "Google Search PPC for B2B RFPs"
+  ],
+  "fwTitle": "Strategic Growth Framework for B2B & Enterprise",
+  "fwText": "B2B growth requires reaching real C-level decision-makers, buying committees, and procurement heads with high-value technical positioning. Real Result designs pipeline-focused B2B campaigns that reduce sales cycles and maximize contract values.",
+  "pillars": [
+   [
+    "Account-Based Marketing (ABM)",
+    "Surgically target high-value enterprise accounts across LinkedIn, IP-targeted display, and executive content drops."
+   ],
+   [
+    "High-Intent Technical SEO",
+    "Dominate commercial search terms, software comparison keywords, and enterprise RFP queries."
+   ],
+   [
+    "Thought Leadership & Whitepapers",
+    "Establish industry authority through benchmark reports, case study tear-downs, and CEO executive commentary."
+   ],
+   [
+    "Revenue & CRM Closed-Loop Attribution",
+    "Integrate directly with Salesforce, HubSpot, and Zoho to measure exact pipeline revenue, not just vanity clicks."
+   ]
+  ],
+  "segTitle": "B2B & Enterprise Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Enterprise SaaS & Cloud Platforms",
+    "Demo booking funnels and product-led growth scaling."
+   ],
+   [
+    "Industrial & Manufacturing",
+    "B2B distributor acquisition and high-volume supplier RFQs."
+   ],
+   [
+    "IT Services & Consultancies",
+    "Global offshore client acquisition across US, UK, and APAC."
+   ],
+   [
+    "Logistics & Supply Chain",
+    "Fleet contracts and commercial warehousing lead generation."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our B2B & Enterprise growth engagements.",
+  "faqs": [
+   [
+    "How is B2B digital marketing different from B2C?",
+    "B2B involves multiple decision-makers, longer sales cycles (3 to 12 months), and higher deal sizes. Marketing focuses on trust, ROI, technical specifications, and nurturing relationships rather than impulse buying."
+   ],
+   [
+    "Which channels generate the highest quality B2B leads?",
+    "LinkedIn Account-Based Marketing and high-intent Google Search PPC consistently drive the highest quality enterprise inquiries, supported by organic search thought leadership."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your B2B & Enterprise Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "finance": {
+  "title": "Digital Marketing for Finance, NBFCs & Wealth Management",
+  "lead": "Scale loan originations, investment accounts, and fintech app adoption with compliant ad messaging, credit-score pre-qualification, and trust-first digital branding.",
+  "image": "industries/finance.png",
+  "imageAlt": "Finance and wealth growth investment bags with rupee symbol and houses",
+  "stats": [
+   [
+    "+280%",
+    "Loan Application Volume"
+   ],
+   [
+    "-38%",
+    "CPA Reduction"
+   ],
+   [
+    "84%",
+    "Lead Qualification Rate"
+   ],
+   [
+    "100%",
+    "Regulatory Compliance"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Financial Intent Google Ads",
+   "SEBI/RBI Compliant Content Marketing",
+   "Interactive Financial Calculator Development",
+   "Multi-Dialect Telecalling & IVR Integration",
+   "HNI Wealth Management Lead Generation"
+  ],
+  "fwTitle": "Strategic Growth Framework for BFSI & Fintech",
+  "fwText": "Financial services demand zero-tolerance compliance combined with aggressive CAC optimization. We build bank-grade conversion funnels that drive verified applicants for loans, mutual funds, insurance, and wealth advisory.",
+  "pillars": [
+   [
+    "Regulatory Compliance & Disclosures",
+    "Ad copy and landing pages engineered to strictly satisfy RBI, SEBI, and advertising standards."
+   ],
+   [
+    "High-Intent Financial Search PPC",
+    "Capture active borrowers and investors searching for home loans, personal loans, or wealth managers."
+   ],
+   [
+    "Interactive Calculators & Tools",
+    "SIP calculators, EMI estimators, and tax tools that convert casual visitors into verified leads."
+   ],
+   [
+    "Encrypted Lead Routing",
+    "Instant, end-to-end encrypted CRM delivery straight to relationship managers within seconds."
+   ]
+  ],
+  "segTitle": "BFSI & Fintech Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "NBFCs & Personal Loan Providers",
+    "Fast disbursement lead funnels with credit checks."
+   ],
+   [
+    "Wealth Managers & Registered Advisors",
+    "HNI client acquisition and bespoke portfolio consultations."
+   ],
+   [
+    "Fintech & Neo-Banking Apps",
+    "User onboarding, KYC completion, and app engagement."
+   ],
+   [
+    "Insurance & Mutual Fund Distributors",
+    "Policy comparison funnels and family retirement plans."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our BFSI & Fintech growth engagements.",
+  "faqs": [
+   [
+    "How do you handle strict financial advertising guidelines?",
+    "All creative copy, disclaimers, APR disclosures, and interest rate representations undergo rigorous pre-flight compliance audits before deployment to protect our clients from regulatory penalties."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your BFSI & Fintech Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "real-estate": {
+  "title": "Real Estate Digital Marketing & Lead Generation Agency",
+  "lead": "Fill your sales lounges with verified property buyers. From luxury villa launches to commercial office leases, we deliver qualified site visits with verified budgets.",
+  "image": "industries/real-estate.png",
+  "imageAlt": "Digital Marketing for Real Estate luxury villa and home development campaigns",
+  "stats": [
+   [
+    "3,200+",
+    "Verified Site Visits"
+   ],
+   [
+    "2.4x",
+    "Inventory Sell-Out Speed"
+   ],
+   [
+    "-45%",
+    "Cost Per Genuine Visit"
+   ],
+   [
+    "+190%",
+    "NRI Investor Reach"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Hyper-Local Meta Lead Ads",
+   "Google Search PPC for Property Keywords",
+   "3D Virtual Tour & Walkthrough Integration",
+   "NRI Expatriate Investor Campaigns",
+   "Automated WhatsApp Site Visit Confirmations"
+  ],
+  "fwTitle": "Strategic Growth Framework for Real Estate",
+  "fwText": "Real estate marketing fails when agencies deliver junk leads who cannot afford the ticket size. Real Result solves this with budget-gated landing pages, 3D interactive walkthroughs, and geotargeted campaigns targeting high-net-worth investors.",
+  "pillars": [
+   [
+    "Budget-Gated Lead Qualification",
+    "Multi-step OTP forms that weed out unqualified inquiries and verify investment readiness."
+   ],
+   [
+    "Cinematic Drone & Walkthrough Ads",
+    "Showcase sample flats, clubhouse amenities, and location advantages with high-production video."
+   ],
+   [
+    "NRI & GCC Investor Targeting",
+    "Target affluent expatriates in UAE, Singapore, US, and UK seeking high-yield homeland property."
+   ],
+   [
+    "Automated Site Visit Scheduling",
+    "Direct CRM calendar integration with cab-pickup options and WhatsApp automated reminders."
+   ]
+  ],
+  "segTitle": "Real Estate Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Luxury Villas & Plotted Communities",
+    "HNI lifestyle storytelling and high-ticket sales."
+   ],
+   [
+    "High-Rise Residential Apartments",
+    "Fast pre-launch inventory bookings and family campaigns."
+   ],
+   [
+    "Commercial IT Parks & Retail Spaces",
+    "B2B corporate leasing and investor ROI projections."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our Real Estate growth engagements.",
+  "faqs": [
+   [
+    "How do you guarantee lead quality in real estate?",
+    "We use 2-step OTP phone verification, explicit budget bracket selection, and immediate qualification call routing within 5 minutes of form submission."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your Real Estate Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "education": {
+  "title": "Education Digital Marketing & Student Admission Agency",
+  "lead": "Drive admissions for universities, K-12 international schools, competitive exam institutes, and EdTech certifications with parent-trusted digital campaigns.",
+  "image": "industries/education.png",
+  "imageAlt": "Education Digital Marketing admissions and institutional growth",
+  "stats": [
+   [
+    "+320%",
+    "Admission Applications"
+   ],
+   [
+    "-40%",
+    "Cost Per Enrolled Student"
+   ],
+   [
+    "68%",
+    "Parent Engagement Rate"
+   ],
+   [
+    "2.1x",
+    "Campus Visit Footfall"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Student Admission Lead Generation",
+   "Campus Video Reels & Drone Tours",
+   "Google Search PPC for College Admissions",
+   "Automated WhatsApp Course Brochure Bots"
+  ],
+  "fwTitle": "Strategic Growth Framework for Education & EdTech",
+  "fwText": "Education decisions are deeply emotional and high-stakes. We craft campaigns that build academic credibility, showcase campus infrastructure, and guide parents and students smoothly from inquiry to confirmed admission.",
+  "pillars": [
+   [
+    "Admission Cycle Seasonality Planning",
+    "Timing campaigns precisely with exam results, counseling windows, and enrollment deadlines."
+   ],
+   [
+    "Parent & Student Multi-Audience Targeting",
+    "Tailored creative messaging: ROI and safety for parents; campus life and career placements for students."
+   ],
+   [
+    "Alumni & Placement Success Stories",
+    "Feature high-package placement proof, university partnerships, and student testimonials."
+   ],
+   [
+    "Counselor CRM & Instant Callbacks",
+    "Route student inquiries straight to academic counselors with automated brochure delivery."
+   ]
+  ],
+  "segTitle": "Education & EdTech Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Universities & Engineering Colleges",
+    "Degree admissions, entrance exam registrations."
+   ],
+   [
+    "K-12 International Schools",
+    "Curriculum highlights, campus tours, early enrollments."
+   ],
+   [
+    "Test Prep & Competitive Coaching",
+    "JEE/NEET/UPSC batch bookings and scholarship exams."
+   ],
+   [
+    "EdTech & Executive Certifications",
+    "Upskilling courses, AI certifications, bootcamps."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our Education & EdTech growth engagements.",
+  "faqs": [
+   [
+    "When should educational institutions start their admission campaigns?",
+    "We recommend starting awareness campaigns 4-6 months before the academic intake, ramping up paid lead generation 60-90 days prior to admission deadlines."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your Education & EdTech Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "ecommerce": {
+  "title": "Performance Marketing Agency for Ecommerce & D2C Brands",
+  "lead": "Scale from 1,000 orders/day to category leadership. We architect high-converting Shopify funnels, Meta Advantage+ ads, Google Performance Max, and Klaviyo email retention.",
+  "image": "industries/ecommerce.png",
+  "imageAlt": "Ecommerce Digital Marketing online store packages on laptop with shopping cart",
+  "stats": [
+   [
+    "4.2x - 6.5x",
+    "Blended ROAS"
+   ],
+   [
+    "24%",
+    "Abandoned Cart Recovery"
+   ],
+   [
+    "+48%",
+    "Repeat Purchase Rate"
+   ],
+   [
+    "100k+",
+    "Monthly Orders Scaled"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Meta Ads Scaling",
+   "Google Shopping & PMax",
+   "Shopify CRO & Speed Optimization",
+   "Klaviyo & WhatsApp Lifecycle Marketing"
+  ],
+  "fwTitle": "Strategic Growth Framework for Ecommerce & D2C",
+  "fwText": "Scaling an ecommerce brand profitably requires balancing first-order ROAS with high lifetime customer value (LTV). Real Result eliminates ad waste with dynamic catalog creative, high-converting landing pages, and automated WhatsApp abandoned cart recovery.",
+  "pillars": [
+   [
+    "Meta Advantage+ Shopping Scaling",
+    "High-velocity UGC testing, dynamic product ads, and creative iterations."
+   ],
+   [
+    "Google Performance Max & Shopping",
+    "Feed optimization, negative brand exclusions, and high-margin bidding."
+   ],
+   [
+    "Conversion Rate Optimization (CRO)",
+    "Sub-second mobile checkout, 1-click UPI, and bundle upsells."
+   ],
+   [
+    "Retention & WhatsApp Automation",
+    "Klaviyo VIP flows, post-purchase cross-sells, and COD confirmation bots."
+   ]
+  ],
+  "segTitle": "Ecommerce & D2C Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Fashion, Apparel & Footwear",
+    "Size guide CRO, aesthetic video ads, seasonal drop campaigns."
+   ],
+   [
+    "Consumer Electronics & Gadgets",
+    "Feature comparison tables, unboxing videos, warranties."
+   ],
+   [
+    "Health Supplements & Nutraceuticals",
+    "Subscription funnels, lab-tested trust proofs, bundles."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our Ecommerce & D2C growth engagements.",
+  "faqs": [
+   [
+    "What is your target ROAS for D2C brands?",
+    "We target a minimum 3.5x to 5.0x blended ROAS depending on product margins, with a core focus on net contribution margin rather than inflated platform metrics."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your Ecommerce & D2C Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "skincare-beauty": {
+  "title": "Skincare & Beauty Brand Growth Agency",
+  "lead": "Build a cult beauty brand. We combine dermatologist endorsements, honest ingredient education, aesthetic TikTok/Reels UGC, and high-repeat loyalty funnels.",
+  "image": "photos/1571781926291-c477ebfd024b.jpg",
+  "imageAlt": "Luxury aesthetic skincare cosmetic bottles and organic beauty products",
+  "stats": [
+   [
+    "+85%",
+    "Customer Lifetime Value (LTV)"
+   ],
+   [
+    "12.4%",
+    "UGC Video Engagement"
+   ],
+   [
+    "41%",
+    "Repeat Re-order Rate"
+   ],
+   [
+    "-32%",
+    "Customer Acquisition Cost"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Beauty Influencer Gifting & UGC Creation",
+   "Skin Quiz Recommendation Funnels",
+   "Meta Ads Video Optimization",
+   "Beauty Loyalty & Subscription Programs"
+  ],
+  "fwTitle": "Strategic Growth Framework for Beauty & Skincare",
+  "fwText": "In the crowded beauty and skincare space, consumers demand clinical proof, active ingredient education, and aesthetic unboxing experiences. Real Result creates performance campaigns that turn casual buyers into lifelong brand advocates.",
+  "pillars": [
+   [
+    "Clinical Efficacy & Ingredient Proof",
+    "Highlight active ingredients (Niacinamide, Salicylic, Peptides) with laboratory credibility."
+   ],
+   [
+    "Aesthetic Creator & Dermatologist UGC",
+    "Texture shots, AM/PM routine videos, and dermatologist reaction reels."
+   ],
+   [
+    "Interactive Skin Quiz Funnels",
+    "Help customers discover their exact routine, doubling conversion rates."
+   ],
+   [
+    "Automated Re-Order Triggers",
+    "Predictive 30-day and 60-day WhatsApp reminders when serums and creams run low."
+   ]
+  ],
+  "segTitle": "Beauty & Skincare Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Active Ingredient Skincare (Serums, Toners)",
+    "Science-backed formulas, skin barrier repair."
+   ],
+   [
+    "Organic & Ayurvedic Cosmetics",
+    "Clean beauty, toxin-free certificates, natural glow."
+   ],
+   [
+    "Haircare & Scalp Treatment",
+    "Hair fall solutions, salon-grade hair masks."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our Beauty & Skincare growth engagements.",
+  "faqs": [
+   [
+    "How do you handle customer skepticism in skincare marketing?",
+    "We focus heavily on clinical trial data, dermatologist reviews, visible 4-week split-screen results, and unfiltered customer video testimonials."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your Beauty & Skincare Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "home-decor": {
+  "title": "Digital Marketing for Home Decor & Interior Brands",
+  "lead": "Inspire homeowners and interior architects. We combine Pinterest visual discovery, Instagram architectural reels, 3D room visualizers, and catalog remarketing.",
+  "image": "photos/homedecor.jpg",
+  "imageAlt": "Modern interior design and living space",
+  "stats": [
+   [
+    "+54%",
+    "Average Order Value Lift"
+   ],
+   [
+    "1.2M+",
+    "Pinterest Organic Reach"
+   ],
+   [
+    "+175%",
+    "Showroom Walk-in Leads"
+   ],
+   [
+    "5.1x",
+    "Return on Ad Spend (ROAS)"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Shoppable Lookbook Development",
+   "Pinterest & Instagram Visual Ads",
+   "Showroom Experience Footfall Campaigns",
+   "Architect & Trade Partner Lead Funnels"
+  ],
+  "fwTitle": "Strategic Growth Framework for Home Decor & Furnishing",
+  "fwText": "Home decor is an aspirational, visual-first purchase with high average order value (AOV). Real Result engineers marketing campaigns that turn aesthetic home dreams into room-by-room cart checkouts and showroom consultations.",
+  "pillars": [
+   [
+    "Visual Inspiration & Room Lookbooks",
+    "Shoppable editorial rooms where users can buy the entire curated look."
+   ],
+   [
+    "Architect & Interior Designer Trade Programs",
+    "B2B portals with trade discounts for luxury interior consultants."
+   ],
+   [
+    "Pinterest & Instagram Ads Dominance",
+    "Capturing high-intent remodelers searching for aesthetic mood boards."
+   ],
+   [
+    "Local Showroom & Experience Center Drive",
+    "Map ads driving affluent homeowners to touch and feel furniture in person."
+   ]
+  ],
+  "segTitle": "Home Decor & Furnishing Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Luxury Furniture & Sofas",
+    "Bespoke craftsmanship, leather and solid wood pieces."
+   ],
+   [
+    "Lighting, Rugs & Soft Furnishings",
+    "Modern chandeliers, hand-tufted carpets, aesthetic accents."
+   ],
+   [
+    "Modular Kitchens & Wardrobes",
+    "Consultation bookings and 3D floor plan estimates."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our Home Decor & Furnishing growth engagements.",
+  "faqs": [
+   [
+    "How do you sell high-ticket furniture online?",
+    "We combine high-resolution zoomable fabric details, AR room visualizers, customer home tour videos, and direct video consultations with design experts."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your Home Decor & Furnishing Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "ev": {
+  "title": "Electric Vehicle (EV) Digital Marketing Agency",
+  "lead": "Accelerate the electric transition. We drive verified test-drive bookings, demystify range anxiety, build dealership franchisee networks, and scale 2W/4W/Commercial EV adoption.",
+  "image": "photos/1593941707882-a5bba14938c7.jpg",
+  "imageAlt": "Electric vehicle charging technology",
+  "stats": [
+   [
+    "18,500+",
+    "Test Drive Bookings"
+   ],
+   [
+    "950+",
+    "Franchisee Dealer Leads"
+   ],
+   [
+    "-46%",
+    "Cost Per Qualified Test Drive"
+   ],
+   [
+    "25M+",
+    "Brand Video Views"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Test Drive Lead Generation Engine",
+   "Dealership Franchisee B2B Campaigns",
+   "Cost of Ownership Interactive Calculators",
+   "Automotive Video Production & Reels"
+  ],
+  "fwTitle": "Strategic Growth Framework for Electric Vehicles",
+  "fwText": "Electric mobility marketing requires educating consumers on total cost of ownership (TCO), range reliability, and charging infrastructure while driving local test drives. Real Result crafts high-impact launch campaigns for emerging and established EV OEMs.",
+  "pillars": [
+   [
+    "Range Anxiety & TCO Education",
+    "Savings calculators showing petrol vs. electric cost differences per kilometer."
+   ],
+   [
+    "Hyper-Local Test Drive Engine",
+    "Automated booking forms connecting prospects with the nearest dealership in real time."
+   ],
+   [
+    "Dealership & Franchisee Network Scale",
+    "High-intent B2B campaigns attracting seasoned auto dealers to open new showrooms."
+   ],
+   [
+    "Influencer Road Tests & Range Challenges",
+    "Real-world creator stress tests proving durability, hill climb, and battery longevity."
+   ]
+  ],
+  "segTitle": "Electric Vehicles Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Electric 2-Wheelers (Scooters & Bikes)",
+    "Youth, commuter, and delivery fleet adoption."
+   ],
+   [
+    "Electric Passenger Cars (4W)",
+    "Premium tech features, ADAS, and luxury green mobility."
+   ],
+   [
+    "Commercial EVs & Electric 3-Wheelers",
+    "Last-mile logistics fleets and commercial driver financing."
+   ],
+   [
+    "EV Charging Infrastructure & Batteries",
+    "Station discovery apps, commercial charger hosting."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our Electric Vehicles growth engagements.",
+  "faqs": [
+   [
+    "How do you ensure test drive leads actually show up at the showroom?",
+    "We use automated WhatsApp slot confirmation, SMS directions with Google Maps pin, and calendar reminders 2 hours prior to the test drive."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your Electric Vehicles Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "automotive": {
+  "title": "Automotive Digital Marketing Agency",
+  "lead": "Drive automotive showroom walk-ins, service bay bookings, and aftermarket part sales with high-octane digital marketing campaigns.",
+  "image": "photos/automotive.jpg",
+  "imageAlt": "Automotive vehicle showroom",
+  "stats": [
+   [
+    "+260%",
+    "Showroom Inquiries"
+   ],
+   [
+    "+190%",
+    "Service Bay Bookings"
+   ],
+   [
+    "-38%",
+    "Cost Per Test Ride"
+   ],
+   [
+    "62%",
+    "Catchment Zone Share"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Geo-Targeted Showroom Walk-in Campaigns",
+   "Automated Service Booking WhatsApp Bots",
+   "Launch Pre-Booking Landing Pages",
+   "Google Local 3-Pack for Service Bays"
+  ],
+  "fwTitle": "Strategic Growth Framework for Automotive & Auto Ancillary",
+  "fwText": "Automotive purchases are driven by passion, status, and performance. Real Result crafts digital campaigns for automobile dealerships, OEM launches, service center chains, and aftermarket accessory brands that dominate local catchment zones.",
+  "pillars": [
+   [
+    "Regional Catchment Geo-Fencing",
+    "Target vehicle owners within 10km of authorized dealer showrooms."
+   ],
+   [
+    "New Vehicle Launch Pre-Booking Funnels",
+    "Build viral launch waitlists and VIP token reservation systems."
+   ],
+   [
+    "Periodic Service & Bay Utilization",
+    "Automated service reminder SMS/WhatsApp campaigns that fill workshop bays."
+   ],
+   [
+    "Accessories & Performance Aftermarket Sales",
+    "Ecommerce scaling for alloy wheels, detailing, ceramic coatings, and audio."
+   ]
+  ],
+  "segTitle": "Automotive & Auto Ancillary Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Car & Motorcycle Dealerships",
+    "Test drive appointments, inventory clearance, trade-ins."
+   ],
+   [
+    "Auto Service Centers & Detailing",
+    "Ceramic coating packages, periodic maintenance bookings."
+   ],
+   [
+    "Auto Components & Spare Parts",
+    "B2B garage supply networks and direct-to-consumer parts."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our Automotive & Auto Ancillary growth engagements.",
+  "faqs": [
+   [
+    "Can you run campaigns specifically for a single dealer showroom location?",
+    "Yes. We specialize in radius-based hyper-local geo-fencing (5-15km) to ensure marketing budget is spent only on prospects within your showroom's immediate sales territory."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your Automotive & Auto Ancillary Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ },
+ "travel-tourism": {
+  "title": "Travel, Resort & Tourism Marketing Agency",
+  "lead": "Inspire travelers and bypass costly OTA commissions. We drive direct bookings for luxury resorts, curated tour operators, and adventure travel companies.",
+  "image": "industries/tourism.png",
+  "imageAlt": "Tourism Marketing with travelers, yellow suitcase luggage and tropical resort on phone",
+  "stats": [
+   [
+    "58%",
+    "Direct Booking Share"
+   ],
+   [
+    "₹24L+",
+    "OTA Commission Savings"
+   ],
+   [
+    "-44%",
+    "Cost Per Inquiry"
+   ],
+   [
+    "94%",
+    "Peak Season Occupancy"
+   ]
+  ],
+  "tagLabel": "Core Services:",
+  "tags": [
+   "Direct Booking Meta & Google Ads",
+   "Cinematic Drone & Resort Photography",
+   "WhatsApp Automated Tour Itinerary Bots",
+   "Destination Wedding Lead Generation"
+  ],
+  "fwTitle": "Strategic Growth Framework for Travel & Hospitality",
+  "fwText": "Relying entirely on Booking.com or MakeMyTrip burns 18-25% in OTA commissions. Real Result helps luxury resorts and tour operators capture direct bookings through breathtaking drone visuals, seasonal package ads, and frictionless WhatsApp itineraries.",
+  "pillars": [
+   [
+    "Cinematic Visual Storytelling",
+    "Drone footage of villas, infinity pools, sunset views, and local culinary experiences."
+   ],
+   [
+    "Direct Booking Engine CRO",
+    "Best-rate guarantees and seamless booking widgets that convert lookers into stayers."
+   ],
+   [
+    "Custom Tour Itinerary Lead Funnels",
+    "Interactive travel planners that send bespoke PDF itineraries over WhatsApp instantly."
+   ],
+   [
+    "Seasonal Holiday Blitz Campaigns",
+    "Target weekend getaway seekers during long weekends, Diwali, New Year, and summer breaks."
+   ]
+  ],
+  "segTitle": "Travel & Hospitality Sub-Sectors We Scale",
+  "segText": "Specialized execution models tailored to unique buyer journeys and product economics.",
+  "segments": [
+   [
+    "Luxury Resorts & Boutique Heritage Stays",
+    "Weekend getaways, wellness retreats, destination weddings."
+   ],
+   [
+    "International & Domestic Tour Operators",
+    "Honeymoon packages, Europe/Bali tours, pilgrimage routes."
+   ],
+   [
+    "Adventure Sports & Eco-Tourism",
+    "Trekking camps, wildlife safaris, scuba diving certifications."
+   ]
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqText": "Everything you need to know about our Travel & Hospitality growth engagements.",
+  "faqs": [
+   [
+    "How do you help hotels compete against OTAs like Booking.com?",
+    "We offer direct-booking perks (complimentary breakfast, spa vouchers, room upgrades), optimize Google Hotel Ads, and run remarketing campaigns targeting visitors who viewed OTA listings."
+   ]
+  ],
+  "ctaTitle": "Ready to Grow Your Travel & Hospitality Business?",
+  "ctaText": "Schedule a strategy briefing with our industry team. We'll evaluate your unit economics, acquisition funnels, and current market positioning."
+ }
+}

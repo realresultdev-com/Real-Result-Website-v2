@@ -1,0 +1,30 @@
+<div class="modal" id="consultModal" role="dialog" aria-modal="true" aria-labelledby="consultTitle" hidden>
+  <div class="modal-box">
+    <button type="button" class="modal-close" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <h2 id="consultTitle">Talk with an Expert</h2>
+    <p class="modal-sub">Tell us about your project or questions. Our team will review your details and get back to you promptly.</p>
+    <form id="consultForm" class="consult-form">
+      <div class="form-grid">
+        <label><span>Full Name <i>(required)</i></span><input name="name" required autocomplete="name"></label>
+        <label><span>Company Name <i>(required)</i></span><input name="company" required autocomplete="organization"></label>
+        <label><span>Business Email <i>(required)</i></span><input name="email" type="email" required autocomplete="email"></label>
+        <label><span>Phone Number</span><input name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <fieldset>
+        <legend>Area of Interest</legend>
+        <div class="chip-group">
+          <button type="button" aria-pressed="false">Technology &amp; Software</button>
+          <button type="button" aria-pressed="false">AI Communication</button>
+          <button type="button" aria-pressed="false">Marketing &amp; Media</button>
+          <button type="button" aria-pressed="false">Human Resources</button>
+          <button type="button" aria-pressed="false">Multiple Solutions</button>
+        </div>
+      </fieldset>
+      <label class="full"><span>Project Scope or Requirements</span><textarea name="scope" rows="3"></textarea></label>
+      <button type="submit" class="modal-submit">Schedule Consultation</button>
+      <p class="modal-note">We respect your privacy. Your information is strictly confidential under NDA.</p>
+    </form>
+  </div>
+</div>
+
+<a href="#top" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 11l6-6 6 6"/></svg></a>

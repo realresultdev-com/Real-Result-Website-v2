@@ -1,0 +1,636 @@
+{
+ "website-design": {
+  "title": "Website Design",
+  "lead": "Your digital showroom that works 24/7 to turn casual visitors into direct customer phone calls and orders.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20Website%20Design%20service%20for%20my%20business.",
+  "image": "services/website-design.webp",
+  "whyTitle": "Why your business needs a modern website today",
+  "whyText": "Before visiting your shop, calling your office, or ordering your goods, 88% of customers search for you on Google. If you don't have a modern website, or if your current site is slow and broken on smartphones, buyers automatically assume your business is outdated and call your competitor instead.",
+  "why": [
+   [
+    "Instant Trust & Credibility",
+    "A sleek, clean website makes small businesses look established and enterprise businesses look like market leaders."
+   ],
+   [
+    "1-Tap Contact for Mobile Buyers",
+    "Over 80% of your visitors browse from mobile phones. We place 1-tap WhatsApp and phone call buttons right at their thumb."
+   ],
+   [
+    "Permanent Brand Asset You Own 100%",
+    "Unlike Instagram or Facebook where algorithms can shadowban your page, your website is your own sovereign digital property."
+   ]
+  ],
+  "gainTitle": "What you gain when you upgrade your website",
+  "gain": [
+   [
+    "Never Lose High-Value Inquiries",
+    "Fast load times under 2 seconds ensure eager customers don't abandon your site out of frustration."
+   ],
+   [
+    "Ready for Google Search & Ads",
+    "Built with clean SEO architecture so your business shows up when local buyers search for your products."
+   ],
+   [
+    "Zero Monthly Builder Fees",
+    "We write clean, efficient code and hand over full ownership without expensive monthly recurring locks."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "Custom responsive design for iPhone, Android, tablets, and laptops",
+   "Direct 1-tap WhatsApp chat and phone call buttons",
+   "Fast Google-friendly page speed with under 2-second load times",
+   "Interactive Google Maps location and contact form with email alerts",
+   "Complete 100% source code ownership handed over upon launch"
+  ],
+  "deliverTitle": "How we deliver your Website Design",
+  "deliver": [
+   [
+    "Requirement & Screen Plan",
+    "We understand your products, audience, and key services to draft a clean screen layout."
+   ],
+   [
+    "Design & Live Mobile Preview",
+    "We design every page and share a private live link so you can test it directly on your phone."
+   ],
+   [
+    "Launch & Domain Setup",
+    "We connect your official domain (.com, .in), install free SSL security, and go live."
+   ]
+  ],
+  "faqs": [
+   [
+    "How long does it take to launch our new website?",
+    "A standard business website is typically completed and live within 5 to 8 working days from receiving your content."
+   ],
+   [
+    "Will my website open properly on iPhones and budget Android phones?",
+    "Yes. Every website we build is thoroughly tested across iOS Safari, Chrome, and various screen dimensions for seamless performance."
+   ],
+   [
+    "Can I update text and images later by myself?",
+    "Yes, we provide an easy, straightforward management setup or support whenever you need to add new products or photos."
+   ]
+  ]
+ },
+ "ecommerce-platforms": {
+  "title": "Online Store & Ecommerce",
+  "lead": "Your own branded online shop where buyers browse, order, and pay instantly without marketplace commissions.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20Online%20Store%20%26%20Ecommerce%20service%20for%20my%20business.",
+  "image": "services/ecommerce-platforms.webp",
+  "whyTitle": "Why your brand needs its own direct ecommerce shop",
+  "whyText": "Selling on marketplaces like Amazon or Swiggy takes 20% to 35% in commission fees and denies you direct access to your own customer data. Having your own direct ecommerce store allows you to keep 100% of your profits, build repeat customer loyalty, and collect customer phone numbers for repeat marketing.",
+  "why": [
+   [
+    "Keep 100% of Your Profits",
+    "Zero marketplace middleman cuts. The entire sale amount goes straight to your business bank account."
+   ],
+   [
+    "Frictionless UPI & Card Checkout",
+    "Buyers complete payment in seconds using Google Pay, PhonePe, Paytm, credit cards, or Cash on Delivery."
+   ],
+   [
+    "Instant WhatsApp Order Alerts",
+    "Receive immediate notification on WhatsApp the second a customer places an order with full shipping details."
+   ]
+  ],
+  "gainTitle": "Why this turns your retail business into an automated sales machine",
+  "gain": [
+   [
+    "Sell While You Sleep",
+    "Your catalog takes orders, collects money, and generates invoices 24 hours a day, 365 days a year."
+   ],
+   [
+    "Easy Product Management from Phone",
+    "Add new products, change prices, update stock, and mark out-of-stock items in seconds from your mobile."
+   ],
+   [
+    "Automated Shipping Integration",
+    "Connect seamlessly with courier partners for automated tracking and label generation."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "Custom branded storefront with mobile-first cart and checkout",
+   "Instant UPI (GPay, PhonePe), net banking, card, and COD gateway setup",
+   "Direct WhatsApp order confirmation alerts for both you and your buyer",
+   "Simple admin dashboard to manage inventory, discounts, and orders",
+   "Customer account area with order tracking and downloadable invoices"
+  ],
+  "deliverTitle": "How we deliver your Online Store & Ecommerce",
+  "deliver": [
+   [
+    "Product Catalog Setup",
+    "We organize your product categories, variants (sizes/colors), and pricing structure."
+   ],
+   [
+    "Payment Gateway & Checkout Test",
+    "We connect Razorpay/Cashfree/Stripe and run live test transactions to ensure 100% reliability."
+   ],
+   [
+    "Staff Training & Live Launch",
+    "We show your team how to update stock in 2 minutes, package orders, and go live."
+   ]
+  ],
+  "faqs": [
+   [
+    "What payment gateways are supported?",
+    "We integrate Razorpay, Cashfree, PhonePe PG, and Stripe supporting UPI, all major debit/credit cards, and Cash on Delivery."
+   ],
+   [
+    "How do I know when an order is placed?",
+    "You get an immediate WhatsApp message and email with the order summary, customer phone number, and delivery address."
+   ]
+  ]
+ },
+ "mobile-app-development": {
+  "title": "iPhone & Android Apps",
+  "lead": "Put your business icon directly on your customer's phone screen with live Apple App Store & Google Play publishing.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20iPhone%20%26%20Android%20Apps%20service%20for%20my%20business.",
+  "image": "services/mobile-app-development.webp",
+  "whyTitle": "Why mobile apps drive 3x higher repeat sales than websites",
+  "whyText": "Customers check their mobile phones over 90 times a day. When your app icon sits on their home screen, your brand is permanently top of mind. Mobile apps load instantly, work smoothly even on low network connections, and allow you to send free push notifications anytime to announce new offers.",
+  "why": [
+   [
+    "Permanent Real Estate on Customer Phones",
+    "No typing URLs or searching Google. Customers open your app with a single tap from their home screen."
+   ],
+   [
+    "Free Instant Push Notifications",
+    "Broadcast flash sales, festive discounts, or urgent updates directly to thousands of customers for free."
+   ],
+   [
+    "Fluid, Native Speed",
+    "Butter-smooth scrolling and zero lag for browsing products, booking appointments, or tracking orders."
+   ]
+  ],
+  "gainTitle": "Why your growing service or delivery business needs an app",
+  "gain": [
+   [
+    "High Customer Retention",
+    "App users order 3 times more frequently and spend 25% more per transaction than casual web visitors."
+   ],
+   [
+    "Official App Store Credibility",
+    "Being certified and live on Apple App Store and Google Play Store gives your brand verified status."
+   ],
+   [
+    "Direct Offline Capability",
+    "Basic catalog data and account history remain viewable even when mobile internet drops."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "Native cross-platform iOS & Android mobile application",
+   "Full publication assistance on Apple App Store & Google Play Store",
+   "Push notification dashboard to send unlimited customer broadcast alerts",
+   "Customer profile, order history, and live status tracking",
+   "100% full source code ownership with zero monthly licensing lock"
+  ],
+  "deliverTitle": "How we deliver your iPhone & Android Apps",
+  "deliver": [
+   [
+    "User Flow & Screen Wireframes",
+    "We design clean, intuitive screens tailored specifically for thumb-friendly mobile interaction."
+   ],
+   [
+    "App Engineering & Device Testing",
+    "We build the app and test on real iPhones and Android devices across multiple screen sizes."
+   ],
+   [
+    "Store Submission & Launch",
+    "We handle Apple & Google compliance, privacy policies, and release the live version."
+   ]
+  ],
+  "faqs": [
+   [
+    "Do you publish on both Apple App Store and Google Play?",
+    "Yes, we handle the entire submission, review guideline compliance, and publication process for both stores."
+   ],
+   [
+    "Will we own the complete source code?",
+    "Yes! 100% of the source code and store listings belong entirely to your company."
+   ]
+  ]
+ },
+ "performance-marketing": {
+  "title": "Google & Social Media Ads",
+  "lead": "High-intent advertising campaigns that put your offer directly in front of customers with money in hand.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20Google%20%26%20Social%20Media%20Ads%20service%20for%20my%20business.",
+  "image": "services/performance-marketing.webp",
+  "whyTitle": "Why waiting for word-of-mouth is costing you daily sales",
+  "whyText": "Word-of-mouth is great, but it cannot be scaled or predicted. Paid ads on Google and Meta (Instagram/Facebook) allow you to turn on a predictable faucet of qualified enquiries whenever you need business. When someone in your city searches 'best catering near me' or 'buy bridal silk sarees', your ad appears right at the top.",
+  "why": [
+   [
+    "Appear When Buyers Are Searching",
+    "Google Search ads capture people at the exact second they are actively shopping for your service."
+   ],
+   [
+    "Laser Pin-Point City & Demographic Targeting",
+    "Target specific cities, postal codes, age groups, and high-income brackets with zero wasted spend."
+   ],
+   [
+    "Measurable Cost Per Lead",
+    "Track every single rupee spent against actual phone calls, WhatsApp messages, and closed sales."
+   ]
+  ],
+  "gainTitle": "How we prevent wasted ad budgets and deliver real ROI",
+  "gain": [
+   [
+    "Negative Keyword Filtering",
+    "We block free-seekers and irrelevant clicks so you only pay for serious buyers."
+   ],
+   [
+    "High-Converting Ad Creatives",
+    "Eye-catching visuals and persuasive copy that stop people mid-scroll on Instagram."
+   ],
+   [
+    "Transparent Weekly Reporting",
+    "Clear, jargon-free reports showing exactly how many calls and orders were generated."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "Google Search, Call Ads, and Performance Max campaign setup",
+   "Instagram & Facebook Lead Generation and Carousel ad creatives",
+   "Conversion tracking setup for phone calls, WhatsApp clicks, and form submissions",
+   "A/B split testing of ad copy, offers, and audience segments",
+   "Weekly transparent review meetings with cost-per-lead breakdown"
+  ],
+  "deliverTitle": "How we deliver your Google & Social Media Ads",
+  "deliver": [
+   [
+    "Commercial Keyword Audit",
+    "We discover high-intent keywords that customers in your area use when ready to buy."
+   ],
+   [
+    "Ad Creative & Copy Production",
+    "We design conversion-focused graphics and write compelling promotional copy."
+   ],
+   [
+    "Campaign Flight & Optimization",
+    "We launch, monitor daily bid adjustments, and scale the top-performing ad sets."
+   ]
+  ],
+  "faqs": [
+   [
+    "What is the recommended minimum ad budget?",
+    "We tailor budgets to your goal, typically starting from ₹500 to ₹1,500/day for local city campaigns."
+   ],
+   [
+    "How quickly do we start getting customer inquiries?",
+    "Google Search ads often begin generating calls within 24 to 48 hours of campaign activation."
+   ]
+  ]
+ },
+ "seo-geo-ai-search": {
+  "title": "Google Maps & Search Ranking",
+  "lead": "Dominate the Google 3-Pack Maps and organic search so nearby customers call you instead of competitors.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20Google%20Maps%20%26%20Search%20Ranking%20service%20for%20my%20business.",
+  "image": "services/seo-geo-ai-search.webp",
+  "whyTitle": "Why Google Maps ranking is the most valuable asset for local business",
+  "whyText": "When someone needs a clinic, school, textile showroom, lawyer, or industrial equipment, they open Google Maps and call one of the top 3 businesses shown. If your Google Business Profile isn't optimized, you are practically invisible to local buyers. Local SEO brings continuous phone calls every week without paying for clicks.",
+  "why": [
+   [
+    "Top 3 Google Maps Placement",
+    "Gain maximum visibility in the prestigious Google 3-Pack right where 70% of clicks happen."
+   ],
+   [
+    "Free Long-Term Inbound Calls",
+    "Unlike ads which stop when budget ends, high organic ranking continues generating leads month after month."
+   ],
+   [
+    "AI & Voice Search Readiness",
+    "Optimized for Apple Siri, Google Gemini, and voice assistants when customers speak searches out loud."
+   ]
+  ],
+  "gainTitle": "How local SEO drives real foot traffic and calls",
+  "gain": [
+   [
+    "Direct Driving Directions",
+    "Customers tap 'Directions' on Google Maps and drive directly to your store or office."
+   ],
+   [
+    "Trust Building Reviews",
+    "We set up automated review collection workflows to showcase genuine customer 5-star ratings."
+   ],
+   [
+    "Outrank Older Competitors",
+    "Proper citation cleanup and localized content frequently outranks competitors who ignore SEO."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "Complete Google Business Profile (GBP) audit and 100% profile optimization",
+   "Local citation building across top verified business directories",
+   "On-page website SEO for city + product keywords (e.g., 'textile manufacturer in Erode')",
+   "Review generation strategy to increase authentic 5-star customer ratings",
+   "Monthly keyword ranking and phone call tracking reports"
+  ],
+  "deliverTitle": "How we deliver your Google Maps & Search Ranking",
+  "deliver": [
+   [
+    "Profile & Keyword Audit",
+    "We inspect your current Maps standing, keyword gaps, and competitor citation strength."
+   ],
+   [
+    "Local Schema & Citations",
+    "We inject clean geo-location code and synchronize your business name, address, and phone across the web."
+   ],
+   [
+    "Ranking Push & Monitoring",
+    "We track your rank growth across local neighborhood grids and adjust weekly."
+   ]
+  ],
+  "faqs": [
+   [
+    "How long does it take to rank on Google Maps?",
+    "Initial ranking improvements typically show within 3 to 6 weeks, with top-3 positions established over 2 to 3 months."
+   ],
+   [
+    "Do I have to pay Google for every click from Maps?",
+    "No! Organic Google Maps ranking clicks and phone calls are 100% free."
+   ]
+  ]
+ },
+ "brand-identity-logo": {
+  "title": "Logo & Brand Identity",
+  "lead": "An unforgettable logo and cohesive visual identity that makes your business look premium and trusted.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20Logo%20%26%20Brand%20Identity%20service%20for%20my%20business.",
+  "image": "photos/1600132806370-bf17e65e942f.jpg",
+  "whyTitle": "Why a generic logo hurts your pricing power",
+  "whyText": "When customers see a cheap, clip-art logo, they immediately negotiate on price because your brand looks small and unestablished. A custom, thoughtfully crafted logo and cohesive color palette positions your business as an industry leader, allowing you to charge premium prices and build lasting brand recall.",
+  "why": [
+   [
+    "Instant Visual Recognition",
+    "A distinctive mark that customers recognize on signboards, packaging, trucks, and online."
+   ],
+   [
+    "Complete Copyright Ownership",
+    "100% original custom artwork with full trademark-ready intellectual property handover."
+   ],
+   [
+    "Consistent Look Across All Materials",
+    "Matching colors, typography, and stationery so your brand looks unified and high-end everywhere."
+   ]
+  ],
+  "gainTitle": "What a complete brand identity package delivers",
+  "gain": [
+   [
+    "Charge Premium Rates",
+    "Customers willingly pay more for brands that look polished, professional, and well-packaged."
+   ],
+   [
+    "Ready for All Print Scales",
+    "Vector files that look razor-sharp on a 2-inch business card or a 50-foot roadside billboard."
+   ],
+   [
+    "Brand Style Guide Book",
+    "Clear color codes (HEX, CMYK, Pantone) and font rules so any printer or designer maintains consistency."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "3 to 5 original custom logo design concepts to choose from",
+   "Vector master files: AI, EPS, PDF, SVG, and transparent PNG",
+   "Business card, letterhead, envelope, and email signature designs",
+   "Social media profile badges, banners, and watermark stamps",
+   "Official Brand Guidelines book defining colors, fonts, and usage rules"
+  ],
+  "deliverTitle": "How we deliver your Logo & Brand Identity",
+  "deliver": [
+   [
+    "Moodboard & Concept Research",
+    "We research your industry, competitors, and aesthetic preferences to explore visual directions."
+   ],
+   [
+    "Concept Presentation",
+    "We present distinct, custom logo concepts shown on realistic 3D mockups (signboards, stationery)."
+   ],
+   [
+    "Master Kit Packaging",
+    "Once you approve your favorite, we package all print and digital master files with full rights."
+   ]
+  ],
+  "faqs": [
+   [
+    "How many revisions are included?",
+    "We provide multiple rounds of revisions on your chosen direction until you are 100% satisfied."
+   ],
+   [
+    "Will we own the legal rights to trademark the logo?",
+    "Yes! You receive 100% exclusive copyright ownership to register the mark as a legal trademark."
+   ]
+  ]
+ },
+ "video-editing-motion": {
+  "title": "Video Shooting & Editing",
+  "lead": "Crisp 4K video storytelling that showcases your factory, customer reviews, and product craftsmanship.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20Video%20Shooting%20%26%20Editing%20service%20for%20my%20business.",
+  "image": "services/video-editing-motion.webp",
+  "whyTitle": "Why video is the #1 medium that builds immediate trust",
+  "whyText": "Text and photos can be staged, but video shows the real reality of your factory, your team, and your satisfied clients. A 60-second video of your manufacturing machinery in action or a genuine client testimonial creates instant trust that no sales brochure can match, speeding up customer purchase decisions dramatically.",
+  "why": [
+   [
+    "Proof of Capability & Scale",
+    "Showcase clean factories, advanced machinery, and real craftsmanship to impress clients."
+   ],
+   [
+    "Authentic Client Testimonials",
+    "Real clients speaking on camera about their positive experience is the ultimate sales closer."
+   ],
+   [
+    "Optimized for WhatsApp Sharing",
+    "Compressed high-clarity video formats ready for quick sharing by your sales team to prospects."
+   ]
+  ],
+  "gainTitle": "How video content accelerates your business pipeline",
+  "gain": [
+   [
+    "Explains Complex Products in 60 Seconds",
+    "Animated graphics and voiceover explain machinery or software effortlessly."
+   ],
+   [
+    "Multi-Platform Repurposing",
+    "One shoot gives you a YouTube corporate video, 5 Instagram Reels, and website background video."
+   ],
+   [
+    "Bilingual Subtitles",
+    "Clear English and Tamil subtitles so viewers understand even with phone volume muted."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "On-site 4K camera and drone aerial shooting (optional add-on)",
+   "Dynamic professional video editing with color grading and audio cleanup",
+   "Bilingual on-screen subtitle captions in English & Tamil",
+   "Engaging motion graphics, logo reveals, and call-to-action cards",
+   "Fast-loading web and WhatsApp compressed file exports"
+  ],
+  "deliverTitle": "How we deliver your Video Shooting & Editing",
+  "deliver": [
+   [
+    "Script & Shot List",
+    "We plan the narrative, interview questions, and specific b-roll shots needed."
+   ],
+   [
+    "Production / Ingestion",
+    "We shoot on location or receive your raw mobile/camera footage securely."
+   ],
+   [
+    "Editing, Sound & Master Delivery",
+    "We edit pacing, add licensed background music, color grade, and export final masters."
+   ]
+  ],
+  "faqs": [
+   [
+    "Can you edit raw footage we already recorded on our phones?",
+    "Yes! Send us your raw video clips and we will trim, color correct, add music, and add titles."
+   ],
+   [
+    "Do you provide on-location video shooting in Tamil Nadu?",
+    "Yes, our camera crew shoots across Salem, Erode, Namakkal, Paramathi Velur, and Coimbatore."
+   ]
+  ]
+ },
+ "ecommerce-photography": {
+  "title": "Product Photography",
+  "lead": "Studio-lit, high-resolution product photos that make your items look luxurious, tactile, and irresistible.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20Product%20Photography%20service%20for%20my%20business.",
+  "image": "photos/1523275335684-37898b6baf30.jpg",
+  "whyTitle": "Why poor product photos kill online sales before they start",
+  "whyText": "Online buyers cannot touch, feel, or smell your product — they buy entirely with their eyes. Blurry, poorly lit smartphone photos with bad shadows make even the highest quality textiles, food products, or jewelry look cheap. Professional studio photos reveal true colors, fine texture, and build the confidence buyers need to click 'Order Now'.",
+  "why": [
+   [
+    "Pure White Amazon/E-Commerce Backgrounds",
+    "Pixel-perfect cutout white backgrounds conforming 100% with Amazon, Flipkart, and store standards."
+   ],
+   [
+    "Accurate Color Reproduction",
+    "Calibrated studio lighting ensures colors match real life, drastically reducing customer returns."
+   ],
+   [
+    "Lifestyle & Texture Close-Ups",
+    "Detail shots highlighting stitch quality, fabric grain, metallic finish, and craftsmanship."
+   ]
+  ],
+  "gainTitle": "How high-end product photography pays for itself",
+  "gain": [
+   [
+    "Halve Your Return Rates",
+    "When products look exactly in person like they do on your website, customer returns plummet."
+   ],
+   [
+    "Ready for Print Catalogs & Billboards",
+    "Ultra high-resolution raw files that stay crisp at any zoom level or billboard scale."
+   ],
+   [
+    "Speed Up Website Loading",
+    "We supply both uncompressed print masters and optimized WebP images for instant mobile loading."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "Pure white background packshots for ecommerce marketplaces and online stores",
+   "Contextual lifestyle staging with premium props and textured surfaces",
+   "Macro detail close-up shots highlighting fabric, metal, or ingredients",
+   "Full digital retouching: dust removal, color balancing, and shadow enhancements",
+   "Both high-res print master files and web-optimized lightweight images"
+  ],
+  "deliverTitle": "How we deliver your Product Photography",
+  "deliver": [
+   [
+    "Product Sample Drop-Off",
+    "You courier or hand over product samples to our studio with shot requirements."
+   ],
+   [
+    "Studio Lighting & Shoot",
+    "Our photographers light, style, and shoot every angle (front, back, angled, detail)."
+   ],
+   [
+    "Retouching & File Delivery",
+    "We clean backgrounds, enhance vibrancy, and deliver downloadable cloud folders."
+   ]
+  ],
+  "faqs": [
+   [
+    "How many angles per product are included?",
+    "Standard packages include 4 to 6 angles per item (front, 45-degree, back, and close-up detail)."
+   ],
+   [
+    "How do we get our products back after the shoot?",
+    "We carefully repackage your items and courier them back or arrange personal pickup."
+   ]
+  ]
+ },
+ "ui-ux-architecture": {
+  "title": "App & Screen Design",
+  "lead": "Intuitive, clean screen designs that eliminate confusion and guide visitors straight to ordering.",
+  "whatsapp": "https://wa.me/918111033390?text=Hello%20Real%20Result%20team%2C%20I%20would%20like%20to%20discuss%20your%20App%20%26%20Screen%20Design%20service%20for%20my%20business.",
+  "image": "photos/1586717791821-3f44a563fa4c.jpg",
+  "whyTitle": "Why great design saves thousands in wasted development",
+  "whyText": "Building software without proper screen wireframing is like building a house without an architectural blueprint. Professional UI/UX design lets you test every screen, button, and user journey in an interactive clickable prototype before writing a single line of code, ensuring users never get confused or stuck.",
+  "why": [
+   [
+    "Zero User Confusion",
+    "Every button, card, and menu is engineered so first-time visitors know exactly where to click."
+   ],
+   [
+    "Clickable Prototype Before Coding",
+    "Experience your entire application on your phone like a real app before spending money on backend development."
+   ],
+   [
+    "Apple-Grade Design Aesthetics",
+    "Generous whitespace, premium typography, and subtle micro-interactions that elevate brand perception."
+   ]
+  ],
+  "gainTitle": "What happens when your screens are designed by experts",
+  "gain": [
+   [
+    "Higher Conversion Rates",
+    "Fewer dropped checkouts and fewer abandoned forms because every action feels effortless."
+   ],
+   [
+    "Faster Engineering Delivery",
+    "Developers code 50% faster when working from pixel-perfect Figma design systems."
+   ],
+   [
+    "Clear Stakeholder Alignment",
+    "Investors, partners, and team members can see and test the exact product vision upfront."
+   ]
+  ],
+  "scopeTitle": "What you receive when you work with us",
+  "scope": [
+   "Complete interactive clickable Figma prototype",
+   "Full mobile and desktop screen responsive layouts",
+   "Design tokens: typography scale, color palette, and reusable component library",
+   "Developer handoff files with exact CSS spacing and dimensions",
+   "User journey maps and checkout flow wireframes"
+  ],
+  "deliverTitle": "How we deliver your App & Screen Design",
+  "deliver": [
+   [
+    "User Flow Mapping",
+    "We map out each screen a user encounters from first landing to final conversion."
+   ],
+   [
+    "High-Fidelity Screen Design",
+    "We craft polished, modern UI screens with your exact brand colors and typography."
+   ],
+   [
+    "Clickable Prototype & Review",
+    "We test the interactive prototype together and refine every micro-interaction."
+   ]
+  ],
+  "faqs": [
+   [
+    "What tools do you use for screen design?",
+    "We work in Figma, providing you with full interactive preview links and complete project source files."
+   ],
+   [
+    "Can my developers build directly from your designs?",
+    "Yes, our Figma files include clean component auto-layouts and inspection values ready for engineers."
+   ]
+  ]
+ }
+}
