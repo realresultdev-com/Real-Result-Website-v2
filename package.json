@@ -5,6 +5,8 @@
   "scripts": {
     "build": "node build.js",
     "serve": "node serve.js",
-    "start": "node build.js && node serve.js"
+    "start": "node build.js && node serve.js",
+    "deploy:dev": "node build.js && npx wrangler pages deploy dist --project-name=realresult-v2 --branch=dev",
+    "deploy": "node build.js && npx wrangler pages deploy dist --project-name=realresult-v2 --branch=main"
   }
 }
