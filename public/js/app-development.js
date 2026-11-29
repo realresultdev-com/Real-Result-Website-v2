@@ -171,3 +171,25 @@ techTabs.addEventListener('click', (e) => {
   renderTech(+btn.dataset.i);
 });
 renderTech(0);
+
+// Menu links such as /application-development/#saas open the matching tab and scroll to it.
+const HASH_TABS = {
+  'mobile-apps': [swTabs, 0], 'web-apps': [swTabs, 1], erp: [swTabs, 2], saas: [swTabs, 3], 'whatsapp-ai': [swTabs, 4], cloud: [swTabs, 5],
+  apis: [techTabs, 2],
+};
+const openTabFromHash = () => {
+  const target = HASH_TABS[location.hash.slice(1)];
+  if (!target) return;
+  const [tabs, i] = target;
+  tabs.querySelectorAll('button')[i].click();
+  tabs.closest('section').scrollIntoView();
+};
+openTabFromHash();
+addEventListener('hashchange', openTabFromHash);
+// Late-loading images shift the page, so line the tab section up again once loading finishes.
+let movedByVisitor = false;
+['wheel', 'touchmove', 'keydown', 'mousedown'].forEach((t) => addEventListener(t, () => { movedByVisitor = true; }, { passive: true, once: true }));
+addEventListener('load', () => {
+  const target = HASH_TABS[location.hash.slice(1)];
+  if (target && !movedByVisitor) target[0].closest('section').scrollIntoView({ behavior: 'instant', block: 'start' });
+});

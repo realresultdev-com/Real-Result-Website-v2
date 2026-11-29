@@ -40,6 +40,11 @@ const withActiveNav = (route) => {
 
 const SEO = require('./src/seo');
 
+// Browsers keep CSS/JS for days, so each link carries a hash of the file's contents:
+// a changed file gets a new URL and visitors download it right away.
+const version = (file) => require('crypto').createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public', file))).digest('hex').slice(0, 8);
+const asset = (file) => `/${file}?v=${version(file)}`;
+
 const render = ({ meta, body }, route) => {
   const scripts = ['site.js', ...(meta.scripts ? meta.scripts.split(',').map((s) => s.trim()) : [])];
   const headTags = route === '/404'
@@ -54,7 +59,7 @@ const render = ({ meta, body }, route) => {
   <meta name="theme-color" content="#0e2036">
   <link rel="icon" href="/assets/img/mark.png">
   <link rel="apple-touch-icon" href="/assets/img/mark.png">
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="${asset('css/style.css')}">
 </head>
 <body${meta.bodyClass ? ` class="${meta.bodyClass}"` : ''}>
 ${sprite}
@@ -63,7 +68,7 @@ ${body.trim()}
 
 ${footer}
 ${modal}
-${scripts.map((s) => `<script src="/js/${s}"></script>`).join('\n')}
+${scripts.map((s) => `<script src="${asset(`js/${s}`)}"></script>`).join('\n')}
 </body>
 </html>
 `;

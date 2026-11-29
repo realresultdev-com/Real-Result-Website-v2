@@ -87,3 +87,15 @@ document.querySelectorAll('.consult-form').forEach((form) => form.addEventListen
   form.querySelectorAll('[aria-pressed]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
   if (!consult.hidden) closeConsult();
 }));
+
+// Images that finish loading after the jump to a #section push it down the page,
+// so re-align the section once everything has loaded, unless the visitor has started scrolling.
+if (location.hash.length > 1) {
+  let userScrolled = false;
+  const mark = () => { userScrolled = true; };
+  ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach((t) => addEventListener(t, mark, { passive: true, once: true }));
+  addEventListener('load', () => {
+    const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el && !userScrolled) el.scrollIntoView({ behavior: 'instant', block: 'start' });
+  });
+}
