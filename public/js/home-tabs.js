@@ -75,19 +75,20 @@ const renderWork = (subName) => {
   workSub.innerHTML = subs.map((s) => `<button class="${s === active ? 'active' : ''}">${esc(s)}</button>`).join('');
   workGrid.innerHTML = group.tabs[active].map(group.type === 'site' ? siteCard : workCard).join('');
 };
-workMain.innerHTML = portfolio.map((g, i) => `<button class="${i === 0 ? 'active' : ''}" data-i="${i}"><svg><use href="#${g.icon}"/></svg>${esc(g.label)}</button>`).join('');
-workMain.addEventListener('click', (e) => {
+// Pages built from the home layout (e.g. the Namakkal home) may leave sections out.
+if (workMain) workMain.innerHTML = portfolio.map((g, i) => `<button class="${i === 0 ? 'active' : ''}" data-i="${i}"><svg><use href="#${g.icon}"/></svg>${esc(g.label)}</button>`).join('');
+workMain?.addEventListener('click', (e) => {
   const btn = e.target.closest('button');
   if (!btn) return;
   mainIdx = +btn.dataset.i;
   workMain.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === btn));
   renderWork();
 });
-workSub.addEventListener('click', (e) => {
+workSub?.addEventListener('click', (e) => {
   const btn = e.target.closest('button');
   if (btn) renderWork(btn.textContent);
 });
-renderWork();
+if (workGrid) renderWork();
 
 /* ---------- Ad platforms ---------- */
 const navRow = (items, cls = '') => `<div class="phone-nav ${cls}">${items.map((t) => `<span>${t}</span>`).join('')}</div>`;
@@ -218,7 +219,7 @@ const ads = [
 
 const adTabs = $('#adTabs');
 const adPanel = $('#adPanel');
-adTabs.innerHTML = ads.map((a, i) => `<button class="${i === 0 ? 'active' : ''}" data-i="${i}">${a.ico}${esc(a.label)}</button>`).join('');
+if (adTabs) adTabs.innerHTML = ads.map((a, i) => `<button class="${i === 0 ? 'active' : ''}" data-i="${i}">${a.ico}${esc(a.label)}</button>`).join('');
 const renderAd = (i) => {
   const a = ads[i];
   adPanel.innerHTML = `
@@ -234,10 +235,10 @@ const renderAd = (i) => {
       </div>
     </div>`;
 };
-adTabs.addEventListener('click', (e) => {
+adTabs?.addEventListener('click', (e) => {
   const btn = e.target.closest('button');
   if (!btn) return;
   adTabs.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === btn));
   renderAd(+btn.dataset.i);
 });
-renderAd(0);
+if (adPanel) renderAd(0);

@@ -48,13 +48,15 @@ const PAGES = {
     title: 'Portfolio | Websites, Apps & Campaigns by Real Result',
     description: 'Live websites, web applications, enterprise systems and marketing campaigns that Real Result has built for businesses across Tamil Nadu.',
   },
-  '/locations/namakkal/': {
-    title: 'Best Digital Marketing Agency in Namakkal | Real Result',
-    description: 'Real Result helps Namakkal businesses rank on Google Search and Maps, run Google and Meta ads, and build websites and apps, from our office in Paramathi Velur.',
-  },
+  // Namakkal home page: the main target for "best digital marketing agency / app development in Namakkal".
   '/digital-marketing-agency-namakkal/': {
-    title: 'Digital Marketing Agency in Namakkal | Real Result',
-    canonical: '/locations/namakkal/',
+    title: 'Best Digital Marketing Agency in Namakkal | Real Result',
+    description: 'Real Result is a digital marketing and app development agency for Namakkal: Google Maps and SEO, Google and Meta ads, websites, mobile apps and business software.',
+  },
+  // Office page: supports the Namakkal home instead of competing with it for the same query.
+  '/locations/namakkal/': {
+    title: 'Real Result Namakkal Office | Services & Service Areas',
+    description: 'Real Result in Namakkal District: office details, services, client work and the Namakkal areas we cover, from Tiruchengode and Rasipuram to Paramathi Velur.',
   },
   '/locations/paramathi-velur/': {
     title: 'Digital Marketing Agency in Paramathi Velur | Real Result',
@@ -71,7 +73,7 @@ const PAGES = {
 };
 
 // Routes left out of the sitemap (redirects or pages that canonicalise elsewhere).
-const NOT_IN_SITEMAP = new Set(['/digital-marketing-agency-namakkal/', '/review/']);
+const NOT_IN_SITEMAP = new Set(['/review/']);
 
 const decode = (s) => s
   .replace(/<[^>]+>/g, ' ')
@@ -108,6 +110,7 @@ const organization = {
   email: 'realresult.dev@gmail.com',
   address: {
     '@type': 'PostalAddress',
+    streetAddress: '12/32, High School Building',
     addressLocality: 'Paramathi Velur',
     addressRegion: 'Tamil Nadu',
     postalCode: '638182',

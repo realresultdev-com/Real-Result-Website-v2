@@ -104,11 +104,7 @@ write('/locations/namakkal/', hero(
   'Rated #1 Digital Marketing Agency in Namakkal &amp; Paramathi Velur',
   'Best Digital Marketing<br><span class="gold-accent grad">Company in Namakkal.</span>',
   "Dominate Google search results, capture verified commercial buyers nationwide, and accelerate your business growth with Tamil Nadu's premier digital marketing &amp; application engineering agency."));
-write('/digital-marketing-agency-namakkal/', hero(
-  'Google Maps 3-Pack &amp; Local SEO Authority',
-  'Rank #1 on Google.<br><span class="gold-accent grad">Get Real Results.</span>',
-  'When high-intent commercial buyers in Namakkal, Tiruchengode, or Rasipuram search for your services, place your business in the Top 3 Google Maps pack with guaranteed customer phone calls.'));
-generated++;
+// /digital-marketing-agency-namakkal/ is the Namakkal home page, built from src/pages like any other page.
 
 const reviewUrl = 'https://search.google.com/local/writereview?placeid=ChIJCeVk0hrVqzsRp7foI1ppMUo';
 fs.mkdirSync(path.join(OUT, 'review'), { recursive: true });
@@ -117,7 +113,7 @@ fs.writeFileSync(path.join(OUT, '_redirects'), `/review ${reviewUrl} 302\n`);
 
 // Crawl files: robots.txt, sitemap.xml, llms.txt, and host headers.
 const today = new Date().toISOString().slice(0, 10);
-const priority = (r) => (r === '/' ? '1.0' : /^\/locations\/(namakkal|paramathi-velur|karur)\/$/.test(r) ? '0.9' : r.split('/').length <= 3 ? '0.8' : '0.6');
+const priority = (r) => (r === '/' ? '1.0' : /^\/(digital-marketing-agency-namakkal|locations\/(namakkal|paramathi-velur|karur))\/$/.test(r) ? '0.9' : r.split('/').length <= 3 ? '0.8' : '0.6');
 const sitemapRoutes = [...new Set(routes)].filter((r) => !SEO.NOT_IN_SITEMAP.has(r)).sort();
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

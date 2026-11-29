@@ -159,6 +159,12 @@ body { padding-top: 64px; }
 .s4 { top: 183px; left: 1673px; font-size: 22px; animation-delay: .3s; } .s5 { top: 482px; left: 154px; color: rgba(197,160,89,.6); animation-delay: 1.8s; } .s6 { top: 522px; left: 1102px; animation-delay: 2.2s; }
 @keyframes twinkle { 50% { opacity: .15; transform: scale(.8); } }
 
+/* City home pages (e.g. Namakkal) carry a longer headline in the same hero */
+.hero.city h1 { font-size: 48px; line-height: 52px; letter-spacing: -1.6px; }
+.text-link-inline { color: #0071e3; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) { .hero.city h1 { font-size: 36px; line-height: 1.1; letter-spacing: -1.2px; } }
+@media (max-width: 480px) { .hero.city h1 { font-size: 30px; } }
+
 @media (max-width: 1100px) {
   .hero-grid { padding: 0 24px; }
   .spark { display: none; }
@@ -333,7 +339,7 @@ body { padding-top: 64px; }
 .ad-ico.sm { width: 20px; height: 20px; }
 .ad-panel { display: grid; grid-template-columns: 1fr 1fr; background: #fff; border: 1px solid #e5e5e5; border-radius: 24px; overflow: hidden; }
 .ad-visual { background: #f7f7f7; display: grid; place-items: center; padding: 40px 20px; border-right: 1px solid #e5e5e5; }
-.phone { width: 324px; max-width: 100%; background: #fff; border: 10px solid #111; border-radius: 48px; overflow: hidden; box-shadow: 0 30px 50px -20px rgba(0,0,0,.35); font-size: 12px; color: #111; }
+.ad-visual .phone { width: 324px; max-width: 100%; background: #fff; border: 10px solid #111; border-radius: 48px; overflow: hidden; box-shadow: 0 30px 50px -20px rgba(0,0,0,.35); font-size: 12px; color: #111; }
 .phone-status { display: flex; justify-content: space-between; padding: 10px 20px 4px; font-weight: 700; font-size: 11px; }
 .ig-head { display: flex; align-items: center; gap: 8px; padding: 6px 14px 10px; }
 .ig-head b { display: block; font-size: 12px; }
@@ -349,7 +355,7 @@ body { padding-top: 64px; }
 .ig-actions .heart { color: #ff3b5c; font-size: 24px; line-height: 1; }
 .ig-likes { padding: 0 12px; font-weight: 700; font-size: 11px; }
 .ig-cap { padding: 4px 12px; font-size: 11px; }
-.phone { display: flex; flex-direction: column; height: 600px; }
+.ad-visual .phone { display: flex; flex-direction: column; height: 600px; }
 .scr { flex: 1; overflow: hidden; font-size: 10px; line-height: 1.35; }
 .scr b { font-weight: 700; }
 .scr small { display: block; font-size: 9px; }
@@ -698,7 +704,7 @@ body { padding-top: 64px; }
 .ah-pair svg, .ah-pair .ico, .ah-stores .ico { width: 16px; height: 16px; border-radius: 4px; }
 .ah-pair svg.sm, .ah-stores svg.sm { width: 14px; height: 14px; }
 .ah-toggle .globe { width: 16px; height: 16px; color: #007aff; }
-.ah-mode h1 { margin-top: 20px; font-size: 48px; line-height: 40px; font-weight: 700; letter-spacing: -.03em; color: #000; }
+.ah-mode h1, .ah-mode .ah-title { margin-top: 20px; font-size: 48px; line-height: 40px; font-weight: 700; letter-spacing: -.03em; color: #000; }
 .ah-grad { background: linear-gradient(135deg, #007aff 0%, #5856d6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 12px; }
 .ah-grad.green { background-image: linear-gradient(135deg, #007aff 0%, #34c759 100%); }
 .ah-mode > p { max-width: 576px; margin-top: 20px; font-size: 16px; line-height: 24px; color: rgba(60,60,67,.75); }

@@ -27,7 +27,8 @@ const clients = [
 const clientHtml = clients.map(([file, name]) =>
   `<a class="client-logo" href="/about/#clients" title="${esc(name)}"><img src="/assets/img/clients/${file}.png" alt="${esc(name)} logo" loading="lazy"></a>`
 ).join('');
-$('#clientTrack').innerHTML = clientHtml + clientHtml.replace(/alt="[^"]*"/g, 'alt="" aria-hidden="true"');
+// Pages built from the home layout (e.g. the Namakkal home) may leave sections out.
+if ($('#clientTrack')) $('#clientTrack').innerHTML = clientHtml + clientHtml.replace(/alt="[^"]*"/g, 'alt="" aria-hidden="true"');
 
 const skills = [
   ['iOS Development', '#000', ''], ['Android Development', '#3ddc84', '◆'], ['Google Ads', '#fff;color:#4285f4;border:1px solid #eee', '▲'],
@@ -35,7 +36,7 @@ const skills = [
   ['YouTube Ads', '#ff0000', '▶'], ['AI Automation', '#10a37f', '⬢'], ['Custom ERP', '#5b5bd6', '≡'],
 ];
 const skillHtml = skills.map(([name, bg, icon]) => `<span class="skill"><i style="background:${bg}">${icon}</i>${esc(name)}</span>`).join('');
-$('#skillTrack').innerHTML = skillHtml + skillHtml;
+if ($('#skillTrack')) $('#skillTrack').innerHTML = skillHtml + skillHtml;
 
 const stories = [
   { brand: 'Nike', year: '1988', color: '#111', bg: 'url(/assets/img/photos/nike.jpg)',
@@ -66,7 +67,7 @@ const stories = [
 ];
 const storyTabs = $('#storyTabs');
 const storyCard = $('#storyCard');
-storyTabs.innerHTML = stories.map((s, i) =>
+if (storyTabs) storyTabs.innerHTML = stories.map((s, i) =>
   `<button class="${i === 0 ? 'active' : ''}" data-i="${i}"><span class="dot" style="background:${s.color}"></span>${s.brand} <span class="year">${s.year}</span></button>`
 ).join('');
 const renderStory = (i) => {
@@ -89,13 +90,13 @@ const renderStory = (i) => {
       </div>
     </div>`;
 };
-storyTabs.addEventListener('click', (e) => {
+storyTabs?.addEventListener('click', (e) => {
   const btn = e.target.closest('button');
   if (!btn) return;
   storyTabs.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === btn));
   renderStory(+btn.dataset.i);
 });
-renderStory(0);
+if (storyCard) renderStory(0);
 
 const industries = [
   { name: 'Healthcare', img: 'photos/healthcare.jpg', slug: 'healthcare', practice: 'Healthcare Practice',
@@ -143,7 +144,7 @@ const industries = [
     desc: 'Inspire travelers and bypass costly OTA commissions. We drive direct bookings for luxury resorts, curated tour operators, and adventure travel companies.',
     points: ['Cinematic Visual Storytelling', 'Direct Booking Engine CRO', 'Custom Tour Itinerary Lead Funnels'] },
 ];
-$('#industryStack').innerHTML = industries.map((d, i) => `
+if ($('#industryStack')) $('#industryStack').innerHTML = industries.map((d, i) => `
   <article class="ind-card" style="--i:${i}">
     <div class="ind-body">
       <h3>${esc(d.name)} Digital Marketing</h3>
