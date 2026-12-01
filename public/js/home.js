@@ -38,6 +38,14 @@ const skills = [
 const skillHtml = skills.map(([name, bg, icon]) => `<span class="skill"><i style="background:${bg}">${icon}</i>${esc(name)}</span>`).join('');
 if ($('#skillTrack')) $('#skillTrack').innerHTML = skillHtml + skillHtml;
 
+// Small brand marks for the story tabs. Nike and Apple follow the tab text colour; the others keep their own colours.
+const brandIcons = {
+  Nike: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 7.8 6.44 15.28c-1.46.62-2.68.92-3.67.92-1.12 0-1.93-.39-2.44-1.17-.32-.5-.41-1.14-.28-1.92.13-.77.48-1.6 1.04-2.48.47-.71 1.23-1.64 2.3-2.8a6.1 6.1 0 0 0-.79 1.85c-.28 1.2-.03 2.07.76 2.63.37.26.89.39 1.54.39.52 0 1.11-.08 1.76-.25z"/></svg>',
+  Apple: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 1.43c0 1.14-.49 2.27-1.18 3.08-.74.9-1.99 1.57-2.98 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.2-2.98.81-.94 2.15-1.64 3.25-1.68.03.13.05.28.05.43zm4.57 15.71c-.03.07-.47 1.58-1.52 3.12-.95 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8-1.29-1.82-2.32-4.63-2.32-7.28 0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.23-1 3.86-1 .64 0 2.92.06 4.42 2.19-.12.07-2.63 1.53-2.63 4.63 0 3.71 3.29 4.99 3.33 5.01z"/></svg>',
+  'Coca-Cola': '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e41e2b"/><path d="M4.5 13.2c2.4-2.6 4.6 1.4 7.5-.9 2.9-2.3 5-1.6 7.5.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
+  Pepsi: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff" stroke="#d4d4d4" stroke-width=".8"/><path d="M1.6 9.4A11 11 0 0 1 22.4 9.4C17.4 6.6 9.8 13.4 1.6 9.4z" fill="#e32934"/><path d="M1.3 14.2c6-3.2 14.6 3.6 21.4-.4A11 11 0 0 1 1.3 14.2z" fill="#004b93"/></svg>',
+  Spotify: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1db954"/><path d="M6.4 9.2c3.9-1.2 8-.9 11.3 1M7 12.4c3.2-.9 6.6-.6 9.3.9M7.7 15.3c2.5-.6 5.1-.4 7.3.7" fill="none" stroke="#121212" stroke-width="1.7" stroke-linecap="round"/></svg>',
+};
 const stories = [
   { brand: 'Nike', year: '1988', color: '#111', bg: 'url(/assets/img/photos/nike.jpg)',
     title: "How Nike 10x'd revenue from $877M to $9.2 Billion",
@@ -68,7 +76,7 @@ const stories = [
 const storyTabs = $('#storyTabs');
 const storyCard = $('#storyCard');
 if (storyTabs) storyTabs.innerHTML = stories.map((s, i) =>
-  `<button class="${i === 0 ? 'active' : ''}" data-i="${i}"><span class="dot" style="background:${s.color}"></span>${s.brand} <span class="year">${s.year}</span></button>`
+  `<button class="${i === 0 ? 'active' : ''}" data-i="${i}"><span class="brand-ico" aria-hidden="true">${brandIcons[s.brand] || ''}</span>${s.brand} <span class="year">${s.year}</span></button>`
 ).join('');
 const renderStory = (i) => {
   const s = stories[i];
