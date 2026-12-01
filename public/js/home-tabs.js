@@ -4,7 +4,7 @@ const photo = (id) => `/assets/img/photos/${id}.jpg`;
 const site = (url, img, headline, tags, name, cat, frame = true) => ({ url, img, headline, tags, name, cat, frame });
 
 const liveSites = {
-  aravinth: site('https://draravinthdentalcare.com/', 'draravinthdentalcare', 'Gentle Root Canal, Implants & Braces in Namakkal', [['Location', 'Namakkal, TN'], ['Rating', '4.9★ (291+ Reviews)']], "Dr. Aravinth's Dental Care", 'Healthcare & Dentistry', true),
+  aravinth: site('https://draravinthdentalcare.com/', 'draravinthdentalcare', 'Gentle Root Canal, Implants & Braces in Namakkal', [['Location', 'Namakkal, TN'], ['Rating', '4.9★ (291+ Reviews)']], "Dr. Aravinth's Dental Care", 'Healthcare & Dentistry', false),
   stm: site('https://stmconstructions.com/', 'stmconstructions', 'Builders, Structural Consultancy & Construction in Erode', [['Location', 'Erode, TN'], ['Sector', 'Construction & Builders']], 'STM Constructions', 'Construction & Real Estate', false),
   solar: site('https://runhitechsolar.com/', 'runhitechsolar', 'MNRE-Approved Solar EPC & Net-Metering in Namakkal', [['Installations', '550+ Rooftops'], ['Warranty', '30-Year Tier-1']], 'Run Hi Tech Solar', 'Clean Energy & Solar EPC', false),
   jobs: site('https://nammaoorujobs.com/jobs', 'nammaoorujobs', 'Local Job Portal & Verified HR Recruitment for Tamil Nadu', [['Region', 'Tamil Nadu'], ['Type', 'Dynamic Job Portal']], 'Namma Ooru Jobs', 'Recruitment & Job Portal', true),
@@ -120,13 +120,13 @@ const screens = {
   google: () => `
     <div class="scr grey">
       <div class="url-row"><span class="urlbar">🔒 google.com/search?q=luxury+villas</span><span class="tabs-count">3</span><span>⋯</span></div>
-      <div class="gsearch"><b class="g">G</b> luxury villas in coimbatore <span class="muted">🎙 ⚲</span></div>
+      <div class="gsearch"><b class="g">G</b> luxury villas in coimbatore <span class="muted">🎙 📷 ⚲</span></div>
       <div class="gtabs"><span class="on">All</span><span>Images</span><span>Maps</span><span>News</span><span>Videos</span></div>
       <div class="gcard"><div class="ad-row nopad"><span class="circle blue sm">RV</span><div><b>Sponsored</b><small>https://www.royalvillas.in</small></div></div>
         <a class="glink">Royal Villas &amp; Gated Communities — Free Site Visit Today</a>
         <small><span class="star">★ 4.9</span> (128 reviews) • 4 BHK Gated Villas</small>
         <p>Luxury gated community villas with clubhouse, private garden &amp; 24/7 security. 100% Vaastu compliant.</p>
-        <div class="chips sm"><span class="blue-t">📞 Call +91 98765 43210</span><span>Floor Plans</span><span>Price List</span></div>
+        <div class="chips sm"><span class="blue-t">📞 Call +91 98XXX XXXXX</span><span>Floor Plans</span><span>Price List</span></div>
       </div>
       <div class="gcard"><small><b>Sponsored</b> · https://www.greenacrehomes.com</small><a class="glink">GreenAcre Premium 3 &amp; 4 BHK Independent Villas</a><p>Prime location with 30+ amenities, swimming pool &amp; gym. Ready to occupy.</p><small class="ulinks"><u>Download Brochure</u> • <u>Site Location</u></small></div>
       <div class="gcard"><small class="muted">https://www.magicbricks.com › coimbatore</small><b class="t">Top 10 Luxury Gated Community Villas in Coimbatore</b><small class="muted">Explore 500+ verified luxury villas with price trends.</small></div>
@@ -191,29 +191,32 @@ const screens = {
     </div>${navRow(['⌂<small>Home</small>', '⚲<small>Search</small>', '▤<small>Your Library</small>', '<em class="g">●</em><small>Premium</small>'], 'dark')}`,
 };
 
+const adLogo = (file) => `<img class="ad-logo" src="/assets/img/ads/${file}" alt="" width="18" height="18">`;
+const phoneStatSvg = '<span class="ph-stat-icons"><svg viewBox="0 0 16 12"><path d="M1 9h2v2H1zm3.5-2.5h2V11h-2zm3.5-2.5h2v7H8zm3.5-2.5h2V11h-2z" fill="currentColor"/></svg><svg viewBox="0 0 16 12"><path d="M8 9.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm-3.2-2a4.6 4.6 0 0 1 6.4 0l-1.1 1.1a3 3 0 0 0-4.2 0L4.8 7.2zm-2.4-2.4a8 8 0 0 1 11.2 0L12.5 5.9a6.4 6.4 0 0 0-9 0L2.4 4.8z" fill="currentColor"/></svg><svg viewBox="0 0 22 12"><rect x="1" y="2" width="17" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="2.8" y="3.6" width="13.4" height="4.8" rx=".8" fill="currentColor"/><rect x="19" y="4.5" width="1.8" height="3" rx=".6" fill="currentColor"/></svg></span>';
+
 const ads = [
-  { key: 'instagram', label: 'Instagram Ads', ico: '<span class="ad-ico" style="background:linear-gradient(45deg,#f9a825,#e91e63,#7b1fa2)"><svg><use href="#s-ig"/></svg></span>',
+  { key: 'instagram', label: 'Instagram Ads', ico: adLogo('instagram.png'),
     title: 'Reach local buyers scrolling Instagram', desc: 'We create eye-catching photo and Reels video ads that bring you direct customer messages and sales inquiries.',
     points: ['Photo & Reels video ads made for your brand', 'Direct Click-to-WhatsApp button for instant chats', 'Targeted to people in your specific city or pin code'] },
-  { key: 'youtube', label: 'YouTube Ads', ico: '<span class="ad-ico" style="background:#ff0000"><svg><use href="#s-yt"/></svg></span>',
+  { key: 'youtube', label: 'YouTube Ads', ico: adLogo('youtube.svg'),
     title: 'Show video commercials on YouTube', desc: 'Get your brand video in front of customers watching YouTube on mobile phones and Smart TVs in your area.',
     points: ['High-quality 15-second commercial video ads', 'Direct booking and call button right on the screen', 'Targeted by city, district, and viewer interests'] },
-  { key: 'google', label: 'Google Search Ads', ico: '<span class="ad-ico" style="background:transparent;color:#4285f4">▲</span>',
-    title: 'Show up when customers search on Google', desc: 'Show up right at the very top when people in your city search for your exact products or services.',
-    points: ['Appear at the top of Google search results', 'Direct Click-to-Call button for instant phone calls', 'Only pay when interested customers click your ad'] },
-  { key: 'facebook', label: 'Facebook & WhatsApp Ads', ico: '<span class="ad-ico round" style="background:#1877f2"><svg><use href="#s-fb"/></svg></span>',
+  { key: 'google', label: 'Google Search Ads', ico: adLogo('googleads.svg'),
+    title: 'Be #1 when customers search on Google', desc: 'Show up right at the very top when people in your city search for your exact products or services.',
+    points: ['Top #1 placement on Google Search results', 'Direct Click-to-Call button for instant phone calls', 'Only pay when interested customers click your ad'] },
+  { key: 'facebook', label: 'Facebook & WhatsApp Ads', ico: adLogo('facebook.svg'),
     title: 'Get direct inquiries on your WhatsApp', desc: "Skip long website forms. Connect interested customers straight to your team's WhatsApp with one tap.",
     points: ['1-click WhatsApp message button on every ad', 'Instant customer conversations and fast bookings', 'Targeted to families and buyers in your local area'] },
-  { key: 'linkedin', label: 'LinkedIn B2B Ads', ico: '<span class="ad-ico" style="background:#0a66c2"><svg><use href="#s-in"/></svg></span>',
+  { key: 'linkedin', label: 'LinkedIn B2B Ads', ico: adLogo('linkedin.svg'),
     title: 'Reach business owners and decision makers', desc: 'Put your business proposals directly in front of company directors, managers, and factory owners.',
     points: ['Target by exact job title, industry & company size', 'Sponsored product demos and case studies', 'Direct B2B quotations and demo requests'] },
-  { key: 'amazon', label: 'Amazon & Prime Ads', ico: '<span class="ad-ico" style="background:#1a73e8">a</span>',
+  { key: 'amazon', label: 'Amazon & Prime Ads', ico: adLogo('amazon.svg'),
     title: 'Sell more products on Amazon', desc: 'Show your products right at the top of Amazon search when buyers are ready to order with 1-click.',
-    points: ['Top-of-search Amazon Sponsored Product placement', 'Prime Video commercials and brand store design', 'Ads that bring orders, with costs you can track'] },
-  { key: 'hotstar', label: 'JioHotstar / OTT Ads', ico: '<span class="ad-ico" style="background:linear-gradient(135deg,#3b5bff,#d61cf0)">✶</span>',
+    points: ['Top-of-search Amazon Sponsored Product placement', 'Prime Video commercials and brand store design', 'Higher orders with lower advertising costs'] },
+  { key: 'hotstar', label: 'JioHotstar / OTT Ads', ico: adLogo('jiohotstar.png'),
     title: 'Advertise during live cricket & movies', desc: 'Show your video ads to millions of viewers watching live sports matches and blockbuster OTT shows.',
     points: ['Video commercials during live cricket match overs', 'Big-screen Smart TV & mobile video distribution', 'Interactive buttons for showroom visits and test drives'] },
-  { key: 'spotify', label: 'Spotify & Audio Ads', ico: '<span class="ad-ico round" style="background:#1db954">≋</span>',
+  { key: 'spotify', label: 'Spotify & Audio Ads', ico: adLogo('spotify.svg'),
     title: 'Reach listeners with audio commercials', desc: 'Speak directly to customers while they commute, workout, or listen to their favorite music and podcasts.',
     points: ['30-second clear voice audio commercial spots', 'Clickable promo cards with discount codes', 'Targeted by playlist genre and listener location'] },
 ];
@@ -224,9 +227,9 @@ if (adTabs) adTabs.innerHTML = ads.map((a, i) => `<button class="${i === 0 ? 'ac
 const renderAd = (i) => {
   const a = ads[i];
   adPanel.innerHTML = `
-    <div class="ad-visual"><div class="phone"><div class="phone-status"><span>9:41</span><span>▾ ▬</span></div>${screens[a.key]()}</div></div>
+    <div class="ad-visual"><div class="phone"><div class="phone-status"><span>9:41</span>${phoneStatSvg}</div>${screens[a.key]()}</div></div>
     <div class="ad-copy">
-      <span class="ad-label">${a.ico.replace('ad-ico', 'ad-ico sm')}${esc(a.label)}</span>
+      <span class="ad-label">${a.ico.replace('ad-logo', 'ad-logo sm')}${esc(a.label)}</span>
       <h3>${esc(a.title)}</h3>
       <p>${esc(a.desc)}</p>
       <ul class="dot-list">${a.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>

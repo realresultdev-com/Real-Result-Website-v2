@@ -74,14 +74,18 @@ function service(slug, d) {
   <section class="svc-hero">
     <div class="container">
       <nav class="crumbs slash" aria-label="Breadcrumb"><a href="/">Home</a><i>/</i><a href="/services/">Services</a><i>/</i><span>${esc(d.title)}</span></nav>
-      <h1>${esc(d.title)}</h1>
-      <p>${esc(d.lead)}</p>
-      <div class="svc-hero-ctas">
-        <button type="button" class="mk-btn dark" data-consult><span>Discuss Your Project</span><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg><img src="/assets/img/mark.png" alt=""></button>
-        <a class="btn btn-outline" href="tel:+918111033390"><svg class="gold-ico"><use href="#i-phone"/></svg>Call +91 81110 33390</a>
-        <a class="btn btn-wa" href="${d.whatsapp}" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>WhatsApp Chat</a>
+      <div class="svc-hero-grid">
+        <div class="svc-hero-copy">
+          <h1>${esc(d.title)}</h1>
+          <p>${esc(d.lead)}</p>
+          <div class="svc-hero-ctas">
+            <button type="button" class="btn btn-svc-primary" data-consult>Discuss Your Project <svg><use href="#i-arrow"/></svg></button>
+            <a class="btn btn-outline" href="tel:+918111033390"><svg class="gold-ico"><use href="#i-phone"/></svg>Call +91 81110 33390</a>
+            <a class="btn btn-wa" href="${d.whatsapp}" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>WhatsApp Chat</a>
+          </div>
+        </div>
+        <figure class="svc-feature"><img src="/assets/img/${d.image}" alt="${esc(d.title)}"></figure>
       </div>
-      <figure class="svc-feature"><img src="/assets/img/${d.image}" alt="${esc(d.title)}"><figcaption><small>Featured Discipline</small><b>${esc(d.title)}</b></figcaption></figure>
     </div>
   </section>
   <section class="svc-block">
